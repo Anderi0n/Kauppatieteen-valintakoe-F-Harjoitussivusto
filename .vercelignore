@@ -1,0 +1,17 @@
+# Vercel deployment ignore rules
+# NOTE: public/data/questions.json is intentionally NOT listed here so
+# `vercel --prod` deploys the full local question bank while GitHub stays clean.
+
+/node_modules
+/.next
+/out
+/.git
+/.claude
+/.idea
+/aalto-prep
+/.env*.local
+/.env
+/exam_*.txt
+/scripts
+*.tsbuildinfo
+npm-debug.log*
