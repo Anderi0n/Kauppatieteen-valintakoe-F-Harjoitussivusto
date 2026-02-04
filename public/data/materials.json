@@ -1,0 +1,2191 @@
+{
+  "metadata": {
+    "version": "1.1.0",
+    "totalSets": 24,
+    "totalQuestions": 72,
+    "source": "YH2 + EkonomiKirja/EkonomiLatex style applied material practice",
+    "graphSets": 17
+  },
+  "sets": [
+    {
+      "id": "m001",
+      "title": "Kuluttajahintaindeksi ja reaalipalkka",
+      "topic": "makrotalous",
+      "source": "YH2 luku 5",
+      "intro": "Taulukko kuvaa palkkaindeksin ja kuluttajahintaindeksin kehitystä.",
+      "table": {
+        "columns": [
+          "Vuosi",
+          "Palkkaindeksi",
+          "KHI"
+        ],
+        "rows": [
+          [
+            "2023",
+            "100",
+            "100"
+          ],
+          [
+            "2024",
+            "106",
+            "104"
+          ],
+          [
+            "2025",
+            "111",
+            "110"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m001q1",
+          "question": "Mikä oli inflaatio vuodesta 2024 vuoteen 2025?",
+          "options": [
+            "5,8 %",
+            "6,0 %",
+            "10,0 %",
+            "4,0 %"
+          ],
+          "correctIndex": 0,
+          "explanation": "(110−104)/104 × 100 ≈ 5,8 %."
+        },
+        {
+          "id": "m001q2",
+          "question": "Mitä reaalipalkalle tapahtui 2024–2025?",
+          "options": [
+            "Se laski hieman",
+            "Se nousi noin 5 %",
+            "Se pysyi täsmälleen samana",
+            "Sitä ei voi arvioida"
+          ],
+          "correctIndex": 0,
+          "explanation": "Palkkaindeksi kasvoi 106:sta 111:een noin 4,7 %, mutta hinnat noin 5,8 %, joten ostovoima heikkeni."
+        },
+        {
+          "id": "m001q3",
+          "question": "Mikä ansa taulukossa on?",
+          "options": [
+            "Nimellisen ja reaalisen muutoksen sekoittaminen",
+            "Keskiarvon ja mediaanin sekoittaminen",
+            "Permutaation käyttö",
+            "Kauppataseen lasku"
+          ],
+          "correctIndex": 0,
+          "explanation": "Palkkaindeksin nousu ei vielä tarkoita ostovoiman nousua."
+        }
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Palkkaindeksi ja kuluttajahintaindeksi",
+        "xKey": "Vuosi",
+        "yKeys": [
+          "Palkkaindeksi",
+          "KHI"
+        ],
+        "data": [
+          {
+            "Vuosi": "2023",
+            "Palkkaindeksi": 100,
+            "KHI": 100
+          },
+          {
+            "Vuosi": "2024",
+            "Palkkaindeksi": 106,
+            "KHI": 104
+          },
+          {
+            "Vuosi": "2025",
+            "Palkkaindeksi": 111,
+            "KHI": 110
+          }
+        ]
+      }
+    },
+    {
+      "id": "m002",
+      "title": "Kysyntä, tarjonta ja hintakatto",
+      "topic": "mikrotalous",
+      "source": "YH2 luvut 6-7",
+      "intro": "Kaupungissa tasapainovuokra olisi 900 euroa. Päättäjät asettavat sitovan vuokrakaton 700 euroon.",
+      "table": {
+        "columns": [
+          "Vuokra",
+          "Kysytyt asunnot",
+          "Tarjotut asunnot"
+        ],
+        "rows": [
+          [
+            "700",
+            "12 000",
+            "8 000"
+          ],
+          [
+            "900",
+            "10 000",
+            "10 000"
+          ],
+          [
+            "1100",
+            "8 500",
+            "12 000"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m002q1",
+          "question": "Kuinka suuri pula syntyy 700 euron vuokrakatolla?",
+          "options": [
+            "4 000 asuntoa",
+            "2 000 asuntoa",
+            "0 asuntoa",
+            "20 000 asuntoa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kysyntä 12 000 miinus tarjonta 8 000 = pula 4 000."
+        },
+        {
+          "id": "m002q2",
+          "question": "Miksi hintakatto on sitova?",
+          "options": [
+            "Se on tasapainohinnan alapuolella",
+            "Se on tasapainohinnan yläpuolella",
+            "Se on sama kuin tasapainohinta",
+            "Se poistaa kysynnän"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hintakatto vaikuttaa vain, jos se jää markkinatasapainon alapuolelle."
+        },
+        {
+          "id": "m002q3",
+          "question": "Mikä käsite kuvaa muutosta vuokran muuttuessa 900:sta 700:aan?",
+          "options": [
+            "Liike pitkin kysyntä- ja tarjontakäyriä",
+            "Kysyntäkäyrän siirtymä oikealle",
+            "Tarjontakäyrän siirtymä oikealle",
+            "Inflaatio"
+          ],
+          "correctIndex": 0,
+          "explanation": "Oman hinnan muutos aiheuttaa liikkeen käyrillä."
+        }
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Vuokra, kysyntä ja tarjonta",
+        "xKey": "Vuokra",
+        "yKeys": [
+          "Kysytyt asunnot",
+          "Tarjotut asunnot"
+        ],
+        "data": [
+          {
+            "Vuokra": 700,
+            "Kysytyt asunnot": 12000,
+            "Tarjotut asunnot": 8000
+          },
+          {
+            "Vuokra": 900,
+            "Kysytyt asunnot": 10000,
+            "Tarjotut asunnot": 10000
+          },
+          {
+            "Vuokra": 1100,
+            "Kysytyt asunnot": 8500,
+            "Tarjotut asunnot": 12000
+          }
+        ]
+      }
+    },
+    {
+      "id": "m003",
+      "title": "Kauppatase ja vaihtotase",
+      "topic": "ulkomaankauppa",
+      "source": "YH2 luku 9",
+      "intro": "Alla on maan ulkomaankaupan eriä miljardeina euroina.",
+      "table": {
+        "columns": [
+          "Erä",
+          "Arvo"
+        ],
+        "rows": [
+          [
+            "Tavaravienti",
+            "78"
+          ],
+          [
+            "Tavaratuonti",
+            "84"
+          ],
+          [
+            "Palveluvienti",
+            "32"
+          ],
+          [
+            "Palvelutuonti",
+            "29"
+          ],
+          [
+            "Ensitulo netto",
+            "2"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m003q1",
+          "question": "Mikä on kauppatase?",
+          "options": [
+            "−6",
+            "+6",
+            "+3",
+            "−1"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tavaravienti − tavaratuonti = 78 − 84 = −6."
+        },
+        {
+          "id": "m003q2",
+          "question": "Mikä on tavara- ja palvelukaupan yhteissaldo?",
+          "options": [
+            "−3",
+            "+3",
+            "−6",
+            "+9"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tavarat −6 ja palvelut +3, yhteensä −3."
+        },
+        {
+          "id": "m003q3",
+          "question": "Mikä väite on oikein?",
+          "options": [
+            "Kauppatase ei sisällä palveluita",
+            "Kauppatase sisältää aina ensitulot",
+            "Palvelutase on sama kuin vaihtotase",
+            "Tuonti lisätään BKT:n nettovientiin"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kauppatase tarkoittaa tavaroiden vientiä ja tuontia."
+        }
+      ]
+    },
+    {
+      "id": "m004",
+      "title": "Korrelaatio ja tulkinta",
+      "topic": "tilastot",
+      "source": "EkonomiKirja 3.2",
+      "intro": "Aineistossa tutkitaan mainoskulujen ja myynnin yhteyttä. Regressiomalli on myynti = 20 + 4 × mainoskulut, R² = 0,64.",
+      "table": {
+        "columns": [
+          "Mainoskulut",
+          "Myynti"
+        ],
+        "rows": [
+          [
+            "5",
+            "40"
+          ],
+          [
+            "8",
+            "53"
+          ],
+          [
+            "10",
+            "61"
+          ],
+          [
+            "12",
+            "69"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m004q1",
+          "question": "Mitä kulmakerroin 4 tarkoittaa?",
+          "options": [
+            "Myynti kasvaa mallissa 4 yksikköä, kun mainoskulut kasvavat yhdellä",
+            "Myynti on aina 4",
+            "R² on 4",
+            "Korrelaatio on aina 4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kulmakerroin kertoo y:n muutoksen yhden x-yksikön muutoksella."
+        },
+        {
+          "id": "m004q2",
+          "question": "Mitä R² = 0,64 tarkoittaa?",
+          "options": [
+            "64 % myynnin vaihtelusta selittyy mallissa mainoskuluilla",
+            "Korrelaatio on −0,64 varmasti",
+            "Myynti kasvaa 64 yksikköä",
+            "Malli todistaa kausaalisuuden"
+          ],
+          "correctIndex": 0,
+          "explanation": "Selitysaste kertoo selitetyn vaihtelun osuuden."
+        },
+        {
+          "id": "m004q3",
+          "question": "Mikä on tärkein tulkinta-ansa?",
+          "options": [
+            "Korrelaatio ei yksin todista kausaalisuutta",
+            "R² voi olla vain negatiivinen",
+            "Kulmakerroin on aina nolla",
+            "Taulukkoa ei voi käyttää"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yhteys ei vielä osoita syy-seuraussuhdetta."
+        }
+      ],
+      "chart": {
+        "type": "scatter",
+        "title": "Mainoskulut ja myynti",
+        "xKey": "Mainoskulut",
+        "yKeys": [
+          "Myynti"
+        ],
+        "data": [
+          {
+            "Mainoskulut": 5,
+            "Myynti": 40
+          },
+          {
+            "Mainoskulut": 8,
+            "Myynti": 53
+          },
+          {
+            "Mainoskulut": 10,
+            "Myynti": 61
+          },
+          {
+            "Mainoskulut": 12,
+            "Myynti": 69
+          }
+        ]
+      }
+    },
+    {
+      "id": "m005",
+      "title": "Todennäköisyys puukaaviona",
+      "topic": "todennakoisyys",
+      "source": "EkonomiKirja 4.3",
+      "intro": "Testi antaa positiivisen tuloksen 90 % sairaista ja 8 % terveistä. Väestöstä 5 % on sairaita.",
+      "table": {
+        "columns": [
+          "Ryhmä",
+          "Osuus",
+          "Positiivinen testi"
+        ],
+        "rows": [
+          [
+            "Sairas",
+            "5 %",
+            "90 %"
+          ],
+          [
+            "Terve",
+            "95 %",
+            "8 %"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m005q1",
+          "question": "Mikä on todennäköisyys olla sairas ja saada positiivinen tulos?",
+          "options": [
+            "4,5 %",
+            "5 %",
+            "8 %",
+            "90 %"
+          ],
+          "correctIndex": 0,
+          "explanation": "0,05 × 0,90 = 0,045 = 4,5 %."
+        },
+        {
+          "id": "m005q2",
+          "question": "Mikä on terveiden positiivisten osuus koko väestöstä?",
+          "options": [
+            "7,6 %",
+            "8,0 %",
+            "95 %",
+            "3,0 %"
+          ],
+          "correctIndex": 0,
+          "explanation": "0,95 × 0,08 = 0,076 = 7,6 %."
+        },
+        {
+          "id": "m005q3",
+          "question": "Miksi P(sairas | positiivinen) ei ole 90 %?",
+          "options": [
+            "Koska positiivisia tulee myös terveistä",
+            "Koska testi ei voi olla positiivinen",
+            "Koska sairaiden osuus on 95 %",
+            "Koska ehdollisia todennäköisyyksiä ei lasketa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ehdollinen todennäköisyys riippuu sekä herkkyydestä että perusyleisyydestä."
+        }
+      ]
+    },
+    {
+      "id": "m006",
+      "title": "Verotus ja marginaalivero",
+      "topic": "verotus",
+      "source": "YH2 luku 11",
+      "intro": "Henkilö saa 1 200 euroa lisätuloa. Verot ja maksut kasvavat 480 euroa.",
+      "table": {
+        "columns": [
+          "Lisätulo",
+          "Verot ja maksut",
+          "Käteen jää"
+        ],
+        "rows": [
+          [
+            "1 200",
+            "480",
+            "720"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m006q1",
+          "question": "Mikä on marginaaliveroaste?",
+          "options": [
+            "40 %",
+            "60 %",
+            "48 %",
+            "72 %"
+          ],
+          "correctIndex": 0,
+          "explanation": "480 / 1200 = 40 %."
+        },
+        {
+          "id": "m006q2",
+          "question": "Mikä on lisätulosta käteen jäävä osuus?",
+          "options": [
+            "60 %",
+            "40 %",
+            "72 %",
+            "120 %"
+          ],
+          "correctIndex": 0,
+          "explanation": "720 / 1200 = 60 %."
+        },
+        {
+          "id": "m006q3",
+          "question": "Mikä ansa liittyy marginaaliveroon?",
+          "options": [
+            "Se koskee lisätuloa, ei koko vuoden tuloja",
+            "Se on aina sama kuin ALV",
+            "Se mittaa BKT:tä",
+            "Se on aina 0 %"
+          ],
+          "correctIndex": 0,
+          "explanation": "Marginaalivero kuvaa viimeisen lisäeuron verotusta."
+        }
+      ]
+    },
+    {
+      "id": "m007",
+      "title": "Lainan kokonaiskustannus",
+      "topic": "rahoitus",
+      "source": "YH2 luku 13",
+      "intro": "Kaksi lainatarjousta näyttää samalta nimelliskorossa, mutta kulut eroavat.",
+      "table": {
+        "columns": [
+          "Laina",
+          "Nimelliskorko",
+          "Avausmaksu",
+          "Kuukausikulu"
+        ],
+        "rows": [
+          [
+            "A",
+            "5 %",
+            "0 €",
+            "0 €"
+          ],
+          [
+            "B",
+            "5 %",
+            "120 €",
+            "6 €"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m007q1",
+          "question": "Kumpi laina on kokonaiskuluiltaan halvempi, jos kaikki muu on sama?",
+          "options": [
+            "A",
+            "B",
+            "Ne ovat varmasti samat",
+            "Ei voi olla eroa"
+          ],
+          "correctIndex": 0,
+          "explanation": "B:ssä on saman koron lisäksi avausmaksu ja kuukausikuluja."
+        },
+        {
+          "id": "m007q2",
+          "question": "Mikä tunnusluku auttaa vertailemaan lainoja?",
+          "options": [
+            "Todellinen vuosikorko",
+            "Mediaani",
+            "Gini-kerroin",
+            "Kauppatase"
+          ],
+          "correctIndex": 0,
+          "explanation": "Todellinen vuosikorko sisältää koron lisäksi pakolliset kulut."
+        },
+        {
+          "id": "m007q3",
+          "question": "Mikä on yleinen laina-ansa?",
+          "options": [
+            "Verrataan vain nimelliskorkoa",
+            "Tarkistetaan kulut",
+            "Lasketaan kuukausierä",
+            "Luetaan ehdot"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nimelliskorko ei yksin kerro kokonaiskustannusta."
+        }
+      ]
+    },
+    {
+      "id": "m008",
+      "title": "Sijoitussalkun hajautus",
+      "topic": "sijoittaminen",
+      "source": "YH2 luku 14",
+      "intro": "Salkku A sisältää yhden osakkeen. Salkku B sisältää 20 eri osaketta eri toimialoilta.",
+      "table": {
+        "columns": [
+          "Salkku",
+          "Kohteita",
+          "Toimialoja"
+        ],
+        "rows": [
+          [
+            "A",
+            "1",
+            "1"
+          ],
+          [
+            "B",
+            "20",
+            "6"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m008q1",
+          "question": "Kummassa salkussa yrityskohtainen riski on pienempi?",
+          "options": [
+            "B",
+            "A",
+            "Sama aina",
+            "Ei voi olla riskiä"
+          ],
+          "correctIndex": 0,
+          "explanation": "Useampi kohde ja toimiala hajauttaa yksittäisen yrityksen riskiä."
+        },
+        {
+          "id": "m008q2",
+          "question": "Poistaako hajautus kaiken riskin?",
+          "options": [
+            "Ei",
+            "Kyllä aina",
+            "Vain jos osakkeita on kaksi",
+            "Vain Suomessa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Markkinariski voi jäädä, vaikka yrityskohtainen riski pienenee."
+        },
+        {
+          "id": "m008q3",
+          "question": "Mikä väite on paras?",
+          "options": [
+            "Hajautus pienentää yksittäisen kohteen vaikutusta",
+            "Hajautus takaa tuoton",
+            "Hajautus tekee verot nollaksi",
+            "Hajautus poistaa inflaation"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hajautuksen hyöty on riskin jakaminen."
+        }
+      ]
+    },
+    {
+      "id": "m009",
+      "title": "Valuuttakurssi ja vienti",
+      "topic": "valuutta",
+      "source": "YH2 luku 15",
+      "intro": "Kurssi muuttuu tasolta 1 € = 1,10 $ tasolle 1 € = 1,00 $.",
+      "table": {
+        "columns": [
+          "Ajankohta",
+          "Kurssi"
+        ],
+        "rows": [
+          [
+            "Alku",
+            "1 € = 1,10 $"
+          ],
+          [
+            "Loppu",
+            "1 € = 1,00 $"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m009q1",
+          "question": "Mitä eurolle tapahtui dollariin nähden?",
+          "options": [
+            "Euro heikkeni",
+            "Euro vahvistui",
+            "Dollari heikkeni",
+            "Mikään ei muuttunut"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yhdellä eurolla saa aiempaa vähemmän dollareita."
+        },
+        {
+          "id": "m009q2",
+          "question": "Miten tämä voi vaikuttaa euroalueen vientiin dollarialueelle?",
+          "options": [
+            "Voi tukea vientiä",
+            "Tekee viennistä aina mahdotonta",
+            "Ei voi vaikuttaa",
+            "Poistaa tuonnin BKT:stä"
+          ],
+          "correctIndex": 0,
+          "explanation": "Heikompi euro voi tehdä euroalueen tuotteista halvempia dollareissa."
+        },
+        {
+          "id": "m009q3",
+          "question": "Mikä on kurssitehtävien ansa?",
+          "options": [
+            "Ei päätetä, kumman valuutan näkökulmasta kurssi on",
+            "Lasketaan mediaani",
+            "Käytetään kombinaatiota",
+            "Unohdetaan BKT-kaava"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kurssimerkintä pitää lukea sanallisesti."
+        }
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Euron dollarikurssi",
+        "xKey": "Ajankohta",
+        "yKeys": [
+          "USD per EUR"
+        ],
+        "data": [
+          {
+            "Ajankohta": "Alku",
+            "USD per EUR": 1.1
+          },
+          {
+            "Ajankohta": "Loppu",
+            "USD per EUR": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m010",
+      "title": "Kestävyys ja ulkoisvaikutus",
+      "topic": "kestava_kehitys",
+      "source": "YH2 luku 3",
+      "intro": "Yritys tuottaa 10 miljoonan euron arvosta tavaroita mutta aiheuttaa 2 miljoonan euron arvioidut ympäristöhaitat.",
+      "table": {
+        "columns": [
+          "Tuotannon arvo",
+          "Ympäristöhaitta"
+        ],
+        "rows": [
+          [
+            "10 milj. €",
+            "2 milj. €"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m010q1",
+          "question": "Miksi BKT voi antaa liian myönteisen kuvan?",
+          "options": [
+            "Se laskee tuotannon, mutta ei suoraan vähennä ympäristöhaittaa",
+            "Se ei laske tuotantoa",
+            "Se mittaa vain mediaania",
+            "Se on sama kuin Gini"
+          ],
+          "correctIndex": 0,
+          "explanation": "BKT mittaa tuotantoa, ei hyvinvoinnin kaikkia kustannuksia."
+        },
+        {
+          "id": "m010q2",
+          "question": "Mikä käsite kuvaa haittaa sivullisille?",
+          "options": [
+            "Negatiivinen ulkoisvaikutus",
+            "Permutaatio",
+            "Reaalikorko",
+            "Moodi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ulkoisvaikutus kohdistuu muihin kuin päätöksen tekijään."
+        },
+        {
+          "id": "m010q3",
+          "question": "Mikä politiikkakeino voisi sisäistää haittaa?",
+          "options": [
+            "Päästövero",
+            "Korrelaatiokerroin",
+            "Korkoa korolle",
+            "Kombinaatio"
+          ],
+          "correctIndex": 0,
+          "explanation": "Päästövero nostaa haitan kustannusta päätöksentekijälle."
+        }
+      ]
+    },
+    {
+      "id": "m011",
+      "title": "Normaalijakauma",
+      "topic": "tilastot",
+      "source": "EkonomiKirja 2.5",
+      "intro": "Pistemäärät ovat normaalijakautuneet keskiarvolla 70 ja keskihajonnalla 10.",
+      "table": {
+        "columns": [
+          "Keskiarvo",
+          "Keskihajonta"
+        ],
+        "rows": [
+          [
+            "70",
+            "10"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m011q1",
+          "question": "Millä välillä on noin 68 % havainnoista?",
+          "options": [
+            "60–80",
+            "50–90",
+            "40–100",
+            "70–80"
+          ],
+          "correctIndex": 0,
+          "explanation": "Noin 68 % on yhden keskihajonnan päässä keskiarvosta."
+        },
+        {
+          "id": "m011q2",
+          "question": "Mikä on z-arvo pistemäärälle 95?",
+          "options": [
+            "2,5",
+            "1,5",
+            "25",
+            "0,25"
+          ],
+          "correctIndex": 0,
+          "explanation": "(95−70)/10 = 2,5."
+        },
+        {
+          "id": "m011q3",
+          "question": "Mikä tulkinta on oikea?",
+          "options": [
+            "95 on selvästi keskiarvoa suurempi tulos",
+            "95 on täsmälleen keskiarvo",
+            "95 on alle mediaanin aina",
+            "95 todistaa jakauman vinoksi"
+          ],
+          "correctIndex": 0,
+          "explanation": "2,5 keskihajontaa keskiarvon yläpuolella on korkea arvo."
+        }
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Normaalijakauman alueet",
+        "xKey": "Väli",
+        "yKeys": [
+          "Osuus"
+        ],
+        "data": [
+          {
+            "Väli": "60-80",
+            "Osuus": 68
+          },
+          {
+            "Väli": "50-90",
+            "Osuus": 95
+          },
+          {
+            "Väli": "40-100",
+            "Osuus": 99.7
+          }
+        ]
+      }
+    },
+    {
+      "id": "m012",
+      "title": "Päätöksenteko miinuspisteillä",
+      "topic": "logiikka",
+      "source": "Valintakoe F strategia",
+      "intro": "Oikeasta saa +1, väärästä −0,5 ja tyhjästä 0. Hakija arvioi eri tehtävissä varmuutensa.",
+      "table": {
+        "columns": [
+          "Tehtävä",
+          "Arvioitu oikean todennäköisyys"
+        ],
+        "rows": [
+          [
+            "A",
+            "80 %"
+          ],
+          [
+            "B",
+            "45 %"
+          ],
+          [
+            "C",
+            "25 %"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "m012q1",
+          "question": "Missä tehtävässä vastaaminen on selvästi järkevintä?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "Kaikissa yhtä järkevää"
+          ],
+          "correctIndex": 0,
+          "explanation": "80 % varmuudella odotusarvo on korkea: 0,8×1 − 0,2×0,5 = 0,7."
+        },
+        {
+          "id": "m012q2",
+          "question": "Milloin vastaamisen odotusarvo muuttuu nollaksi?",
+          "options": [
+            "Kun oikean todennäköisyys on noin 1/3",
+            "Kun se on 1/2",
+            "Kun se on 1/4",
+            "Vain kun se on 100 %"
+          ],
+          "correctIndex": 0,
+          "explanation": "p×1 − (1−p)×0,5 = 0 antaa p = 1/3."
+        },
+        {
+          "id": "m012q3",
+          "question": "Mikä on strateginen ansa?",
+          "options": [
+            "Vastata kaikki puhtaalla arvauksella",
+            "Jättää varmat vastaamatta",
+            "Laskea odotusarvo",
+            "Merkitä epävarmat"
+          ],
+          "correctIndex": 0,
+          "explanation": "Miinuspisteytys tekee heikosta arvauksesta haitallisen."
+        }
+      ]
+    },
+    {
+      "id": "g001",
+      "title": "Inflaatio viivakuviona",
+      "topic": "makrotalous",
+      "source": "YH2 luku 5",
+      "intro": "Kuviossa on kuluttajahintaindeksi usealta vuodelta. Lue muutos suhteessa edelliseen vuoteen, ei suhteessa sataan.",
+      "chart": {
+        "type": "line",
+        "title": "Kuluttajahintaindeksi",
+        "xKey": "Vuosi",
+        "yKeys": [
+          "KHI"
+        ],
+        "data": [
+          {
+            "Vuosi": "2021",
+            "KHI": 100
+          },
+          {
+            "Vuosi": "2022",
+            "KHI": 106
+          },
+          {
+            "Vuosi": "2023",
+            "KHI": 114
+          },
+          {
+            "Vuosi": "2024",
+            "KHI": 118
+          },
+          {
+            "Vuosi": "2025",
+            "KHI": 121
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Vuosi",
+          "KHI"
+        ],
+        "rows": [
+          [
+            "2021",
+            "100"
+          ],
+          [
+            "2022",
+            "106"
+          ],
+          [
+            "2023",
+            "114"
+          ],
+          [
+            "2024",
+            "118"
+          ],
+          [
+            "2025",
+            "121"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g001q1",
+          "question": "Minkä vuoden inflaatio oli suurin edelliseen vuoteen verrattuna?",
+          "options": [
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "correctIndex": 1,
+          "explanation": "2023: (114−106)/106 ≈ 7,5 %, suurempi kuin muut välit."
+        },
+        {
+          "id": "g001q2",
+          "question": "Mikä on yleinen ansa indeksikuviossa?",
+          "options": [
+            "Jaetaan muutos aina sadalla eikä edellisellä indeksillä",
+            "Luetaan akselin otsikko",
+            "Verrataan peräkkäisiä vuosia",
+            "Huomataan trendi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Inflaatio on suhteellinen muutos edellisestä indeksistä."
+        },
+        {
+          "id": "g001q3",
+          "question": "Mitä kuvio kertoo hintatasosta 2021–2025?",
+          "options": [
+            "Hintataso nousi joka vuosi",
+            "Hintataso laski 2024",
+            "Inflaatio oli aina sama",
+            "KHI ei muutu"
+          ],
+          "correctIndex": 0,
+          "explanation": "Indeksi kasvaa jokaisessa pisteessä."
+        }
+      ]
+    },
+    {
+      "id": "g002",
+      "title": "Työttömyys ja suhdanne",
+      "topic": "makrotalous",
+      "source": "YH2 luvut 16 ja 18",
+      "intro": "Kuviossa näkyvät BKT:n kasvu ja työttömyysaste. Huomaa vastakkaiset liikkeet taantumassa.",
+      "chart": {
+        "type": "line",
+        "title": "BKT:n kasvu ja työttömyysaste",
+        "xKey": "Vuosi",
+        "yKeys": [
+          "BKT kasvu %",
+          "Työttömyys %"
+        ],
+        "data": [
+          {
+            "Vuosi": "2021",
+            "BKT kasvu %": 3.1,
+            "Työttömyys %": 7.7
+          },
+          {
+            "Vuosi": "2022",
+            "BKT kasvu %": 2,
+            "Työttömyys %": 6.9
+          },
+          {
+            "Vuosi": "2023",
+            "BKT kasvu %": -0.8,
+            "Työttömyys %": 7.4
+          },
+          {
+            "Vuosi": "2024",
+            "BKT kasvu %": -1.2,
+            "Työttömyys %": 8.2
+          },
+          {
+            "Vuosi": "2025",
+            "BKT kasvu %": 1.1,
+            "Työttömyys %": 7.9
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Vuosi",
+          "BKT kasvu %",
+          "Työttömyys %"
+        ],
+        "rows": [
+          [
+            "2021",
+            "3,1",
+            "7,7"
+          ],
+          [
+            "2022",
+            "2,0",
+            "6,9"
+          ],
+          [
+            "2023",
+            "−0,8",
+            "7,4"
+          ],
+          [
+            "2024",
+            "−1,2",
+            "8,2"
+          ],
+          [
+            "2025",
+            "1,1",
+            "7,9"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g002q1",
+          "question": "Minä vuonna talous oli heikoimmillaan BKT:n kasvun perusteella?",
+          "options": [
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "correctIndex": 2,
+          "explanation": "Vuonna 2024 BKT:n kasvu oli −1,2 %, alin kuviossa."
+        },
+        {
+          "id": "g002q2",
+          "question": "Mikä työttömyyden laji sopii BKT:n heikkenemiseen liittyvään nousuun?",
+          "options": [
+            "Suhdannetyöttömyys",
+            "Kitkatyöttömyys",
+            "Vain kausityöttömyys",
+            "Ei mikään"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kokonaiskysynnän heikkeneminen kasvattaa suhdannetyöttömyyttä."
+        },
+        {
+          "id": "g002q3",
+          "question": "Mikä tulkinta on varovainen ja oikea?",
+          "options": [
+            "BKT:n lasku ja työttömyyden nousu esiintyvät samanaikaisesti kuviossa",
+            "Kuvio todistaa aina yhden syyn",
+            "Työttömyys ei muutu",
+            "BKT kasvaa joka vuosi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kuvio tukee suhdannetulkintaa, mutta yksin ei todista kaikkea kausaalisuutta."
+        }
+      ]
+    },
+    {
+      "id": "g003",
+      "title": "Kysyntä- ja tarjontakäyrät datana",
+      "topic": "mikrotalous",
+      "source": "YH2 luku 6",
+      "intro": "Kuvaaja esittää kysyttyä ja tarjottua määrää eri hinnoilla. Tasapaino löytyy käyrien leikkauskohdasta.",
+      "chart": {
+        "type": "line",
+        "title": "Kysyntä ja tarjonta",
+        "xKey": "Hinta",
+        "yKeys": [
+          "Kysytty määrä",
+          "Tarjottu määrä"
+        ],
+        "data": [
+          {
+            "Hinta": 5,
+            "Kysytty määrä": 120,
+            "Tarjottu määrä": 40
+          },
+          {
+            "Hinta": 7,
+            "Kysytty määrä": 100,
+            "Tarjottu määrä": 70
+          },
+          {
+            "Hinta": 9,
+            "Kysytty määrä": 80,
+            "Tarjottu määrä": 80
+          },
+          {
+            "Hinta": 11,
+            "Kysytty määrä": 60,
+            "Tarjottu määrä": 105
+          },
+          {
+            "Hinta": 13,
+            "Kysytty määrä": 45,
+            "Tarjottu määrä": 130
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Hinta",
+          "Kysytty määrä",
+          "Tarjottu määrä"
+        ],
+        "rows": [
+          [
+            "5",
+            "120",
+            "40"
+          ],
+          [
+            "7",
+            "100",
+            "70"
+          ],
+          [
+            "9",
+            "80",
+            "80"
+          ],
+          [
+            "11",
+            "60",
+            "105"
+          ],
+          [
+            "13",
+            "45",
+            "130"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g003q1",
+          "question": "Mikä on tasapainohinta?",
+          "options": [
+            "5",
+            "7",
+            "9",
+            "13"
+          ],
+          "correctIndex": 2,
+          "explanation": "Hinnalla 9 kysytty ja tarjottu määrä ovat molemmat 80."
+        },
+        {
+          "id": "g003q2",
+          "question": "Mitä hinnalla 5 syntyy?",
+          "options": [
+            "Pula",
+            "Ylijäämä",
+            "Tasapaino",
+            "Inflaatio"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kysytty määrä 120 ylittää tarjotun määrän 40."
+        },
+        {
+          "id": "g003q3",
+          "question": "Mitä hinnalla 13 syntyy?",
+          "options": [
+            "Ylijäämä",
+            "Pula",
+            "Tasapaino",
+            "Korrelaatio"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tarjottu määrä 130 ylittää kysytyn määrän 45."
+        }
+      ]
+    },
+    {
+      "id": "g004",
+      "title": "Hintajousto kuvaajasta",
+      "topic": "mikrotalous",
+      "source": "YH2 luku 7",
+      "intro": "Kuvio näyttää hinnan ja kysytyn määrän muutoksen. Jousto lasketaan prosenttimuutosten suhteena.",
+      "chart": {
+        "type": "line",
+        "title": "Hinta ja kysytty määrä",
+        "xKey": "Tilanne",
+        "yKeys": [
+          "Hinta",
+          "Määrä"
+        ],
+        "data": [
+          {
+            "Tilanne": "Alku",
+            "Hinta": 10,
+            "Määrä": 100
+          },
+          {
+            "Tilanne": "Loppu",
+            "Hinta": 12,
+            "Määrä": 70
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Tilanne",
+          "Hinta",
+          "Määrä"
+        ],
+        "rows": [
+          [
+            "Alku",
+            "10",
+            "100"
+          ],
+          [
+            "Loppu",
+            "12",
+            "70"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g004q1",
+          "question": "Kuinka monta prosenttia hinta nousi?",
+          "options": [
+            "20 %",
+            "16,7 %",
+            "2 %",
+            "30 %"
+          ],
+          "correctIndex": 0,
+          "explanation": "(12−10)/10 × 100 = 20 %."
+        },
+        {
+          "id": "g004q2",
+          "question": "Kuinka monta prosenttia määrä laski?",
+          "options": [
+            "30 %",
+            "20 %",
+            "42,9 %",
+            "70 %"
+          ],
+          "correctIndex": 0,
+          "explanation": "(70−100)/100 = −30 %."
+        },
+        {
+          "id": "g004q3",
+          "question": "Millainen kysyntä on itseisarvoisen jouston perusteella?",
+          "options": [
+            "Joustava",
+            "Joustamaton",
+            "Täysin joustamaton",
+            "Ei voi laskea"
+          ],
+          "correctIndex": 0,
+          "explanation": "|−30 % / 20 %| = 1,5, eli kysyntä on joustava."
+        }
+      ]
+    },
+    {
+      "id": "g005",
+      "title": "Histogrammin lukeminen",
+      "topic": "tilastot",
+      "source": "EkonomiKirja 2.2",
+      "intro": "Histogrammi näyttää havaintojen jakautumisen pisteväleihin.",
+      "chart": {
+        "type": "bar",
+        "title": "Koepisteiden jakauma",
+        "xKey": "Pisteväli",
+        "yKeys": [
+          "Frekvenssi"
+        ],
+        "data": [
+          {
+            "Pisteväli": "0-20",
+            "Frekvenssi": 4
+          },
+          {
+            "Pisteväli": "21-40",
+            "Frekvenssi": 9
+          },
+          {
+            "Pisteväli": "41-60",
+            "Frekvenssi": 18
+          },
+          {
+            "Pisteväli": "61-80",
+            "Frekvenssi": 13
+          },
+          {
+            "Pisteväli": "81-100",
+            "Frekvenssi": 6
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Pisteväli",
+          "Frekvenssi"
+        ],
+        "rows": [
+          [
+            "0-20",
+            "4"
+          ],
+          [
+            "21-40",
+            "9"
+          ],
+          [
+            "41-60",
+            "18"
+          ],
+          [
+            "61-80",
+            "13"
+          ],
+          [
+            "81-100",
+            "6"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g005q1",
+          "question": "Mikä pisteväli on moodiluokka?",
+          "options": [
+            "41-60",
+            "61-80",
+            "21-40",
+            "81-100"
+          ],
+          "correctIndex": 0,
+          "explanation": "Suurin frekvenssi on 18 välillä 41-60."
+        },
+        {
+          "id": "g005q2",
+          "question": "Kuinka monta havaintoa aineistossa on?",
+          "options": [
+            "50",
+            "18",
+            "46",
+            "100"
+          ],
+          "correctIndex": 0,
+          "explanation": "Frekvenssit summautuvat: 4+9+18+13+6=50."
+        },
+        {
+          "id": "g005q3",
+          "question": "Mitä histogrammista ei voi tarkasti tietää?",
+          "options": [
+            "Yksittäisten havaintojen tarkkoja arvoja",
+            "Moodiluokkaa",
+            "Havaintojen lukumäärää",
+            "Luokkien frekvenssejä"
+          ],
+          "correctIndex": 0,
+          "explanation": "Luokiteltu aineisto kertoo välit, ei jokaisen havainnon tarkkaa arvoa."
+        }
+      ]
+    },
+    {
+      "id": "g006",
+      "title": "Hajontakuvio ja regressio",
+      "topic": "tilastot",
+      "source": "EkonomiKirja 3.2",
+      "intro": "Hajontakuviossa tarkastellaan kahden muuttujan yhteyttä.",
+      "chart": {
+        "type": "scatter",
+        "title": "Opiskelutunnit ja pisteet",
+        "xKey": "Tunnit",
+        "yKeys": [
+          "Pisteet"
+        ],
+        "data": [
+          {
+            "Tunnit": 2,
+            "Pisteet": 35
+          },
+          {
+            "Tunnit": 4,
+            "Pisteet": 48
+          },
+          {
+            "Tunnit": 5,
+            "Pisteet": 55
+          },
+          {
+            "Tunnit": 7,
+            "Pisteet": 66
+          },
+          {
+            "Tunnit": 9,
+            "Pisteet": 78
+          },
+          {
+            "Tunnit": 10,
+            "Pisteet": 84
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Tunnit",
+          "Pisteet"
+        ],
+        "rows": [
+          [
+            "2",
+            "35"
+          ],
+          [
+            "4",
+            "48"
+          ],
+          [
+            "5",
+            "55"
+          ],
+          [
+            "7",
+            "66"
+          ],
+          [
+            "9",
+            "78"
+          ],
+          [
+            "10",
+            "84"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g006q1",
+          "question": "Millainen yhteys kuviossa näkyy?",
+          "options": [
+            "Positiivinen lineaarinen yhteys",
+            "Negatiivinen yhteys",
+            "Ei mitään yhteyttä",
+            "Täydellinen vaakasuora yhteys"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pisteet kasvavat tuntien kasvaessa."
+        },
+        {
+          "id": "g006q2",
+          "question": "Mikä on tärkeä tulkinta-ansa?",
+          "options": [
+            "Korrelaatio ei yksin todista kausaalisuutta",
+            "Pisteitä ei voi verrata",
+            "Tunnit ovat aina prosentteja",
+            "Hajontakuvio näyttää BKT:n"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yhteys voi olla vahva, mutta syy-yhteys vaatii muuta perustelua."
+        },
+        {
+          "id": "g006q3",
+          "question": "Mitä pisteiden ennustaminen 8 tunnille olisi?",
+          "options": [
+            "Väliarvio havaittujen pisteiden perusteella",
+            "Mahdotonta kaikissa tilanteissa",
+            "Sama kuin moodi",
+            "Aina tasan 100"
+          ],
+          "correctIndex": 0,
+          "explanation": "8 tuntia on havaintoalueen sisällä, joten regressiomallilla voi interpoloida varovasti."
+        }
+      ]
+    },
+    {
+      "id": "g007",
+      "title": "Valuuttakurssi aikasarjana",
+      "topic": "valuutta",
+      "source": "YH2 luku 15",
+      "intro": "Kuvio näyttää montako dollaria yhdellä eurolla saa.",
+      "chart": {
+        "type": "line",
+        "title": "USD per EUR",
+        "xKey": "Kuukausi",
+        "yKeys": [
+          "USD per EUR"
+        ],
+        "data": [
+          {
+            "Kuukausi": "Tammi",
+            "USD per EUR": 1.12
+          },
+          {
+            "Kuukausi": "Helmi",
+            "USD per EUR": 1.1
+          },
+          {
+            "Kuukausi": "Maalis",
+            "USD per EUR": 1.07
+          },
+          {
+            "Kuukausi": "Huhti",
+            "USD per EUR": 1.03
+          },
+          {
+            "Kuukausi": "Touko",
+            "USD per EUR": 1.05
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Kuukausi",
+          "USD per EUR"
+        ],
+        "rows": [
+          [
+            "Tammi",
+            "1,12"
+          ],
+          [
+            "Helmi",
+            "1,10"
+          ],
+          [
+            "Maalis",
+            "1,07"
+          ],
+          [
+            "Huhti",
+            "1,03"
+          ],
+          [
+            "Touko",
+            "1,05"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g007q1",
+          "question": "Milloin euro oli heikoimmillaan?",
+          "options": [
+            "Huhti",
+            "Tammi",
+            "Touko",
+            "Helmi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Huhtikuussa yhdellä eurolla sai vähiten dollareita."
+        },
+        {
+          "id": "g007q2",
+          "question": "Mitä tammikuusta huhtikuuhun tapahtui?",
+          "options": [
+            "Euro heikkeni dollariin nähden",
+            "Euro vahvistui dollariin nähden",
+            "Dollari heikkeni euroon nähden",
+            "Kurssi ei muuttunut"
+          ],
+          "correctIndex": 0,
+          "explanation": "USD per EUR laski 1,12:sta 1,03:een."
+        },
+        {
+          "id": "g007q3",
+          "question": "Mikä voi olla vaikutus euroalueen vientiin USA:han?",
+          "options": [
+            "Vienti voi helpottua hintakilpailun kautta",
+            "Vienti muuttuu tuonniksi",
+            "Ei voi olla vaikutusta",
+            "Kaikki hinnat tuplaantuvat"
+          ],
+          "correctIndex": 0,
+          "explanation": "Heikompi euro voi tehdä eurohinnoitelluista tuotteista halvempia dollareissa."
+        }
+      ]
+    },
+    {
+      "id": "g008",
+      "title": "Osake ja vertailuindeksi",
+      "topic": "sijoittaminen",
+      "source": "YH2 luku 14",
+      "intro": "Kuvio näyttää osakkeen ja markkinaindeksin kehityksen.",
+      "chart": {
+        "type": "line",
+        "title": "Sijoituksen kehitys",
+        "xKey": "Kuukausi",
+        "yKeys": [
+          "Osake",
+          "Indeksi"
+        ],
+        "data": [
+          {
+            "Kuukausi": "1",
+            "Osake": 100,
+            "Indeksi": 100
+          },
+          {
+            "Kuukausi": "2",
+            "Osake": 108,
+            "Indeksi": 103
+          },
+          {
+            "Kuukausi": "3",
+            "Osake": 95,
+            "Indeksi": 101
+          },
+          {
+            "Kuukausi": "4",
+            "Osake": 112,
+            "Indeksi": 105
+          },
+          {
+            "Kuukausi": "5",
+            "Osake": 118,
+            "Indeksi": 108
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Kuukausi",
+          "Osake",
+          "Indeksi"
+        ],
+        "rows": [
+          [
+            "1",
+            "100",
+            "100"
+          ],
+          [
+            "2",
+            "108",
+            "103"
+          ],
+          [
+            "3",
+            "95",
+            "101"
+          ],
+          [
+            "4",
+            "112",
+            "105"
+          ],
+          [
+            "5",
+            "118",
+            "108"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g008q1",
+          "question": "Kumpi tuotti koko jaksolla enemmän?",
+          "options": [
+            "Osake",
+            "Indeksi",
+            "Molemmat saman",
+            "Ei voi päätellä"
+          ],
+          "correctIndex": 0,
+          "explanation": "Osake nousi 100:sta 118:aan, indeksi 100:sta 108:aan."
+        },
+        {
+          "id": "g008q2",
+          "question": "Mikä kertoo osakkeen suuremmasta riskistä kuviossa?",
+          "options": [
+            "Se vaihtelee voimakkaammin",
+            "Se ei liiku lainkaan",
+            "Indeksi on aina nolla",
+            "Akseli puuttuu"
+          ],
+          "correctIndex": 0,
+          "explanation": "Osake käy välillä 95 ja 118, eli vaihtelu on indeksin vaihtelua suurempaa."
+        },
+        {
+          "id": "g008q3",
+          "question": "Mikä on hajautuksen kannalta tärkeä havainto?",
+          "options": [
+            "Yksittäinen osake voi poiketa paljon indeksistä",
+            "Indeksi on aina riskitön",
+            "Osake ei voi laskea",
+            "Tuotto on aina varma"
+          ],
+          "correctIndex": 0,
+          "explanation": "Yksittäisen kohteen riski voi olla suuri."
+        }
+      ]
+    },
+    {
+      "id": "g009",
+      "title": "Julkisen talouden menot",
+      "topic": "verotus",
+      "source": "YH2 luvut 10-11",
+      "intro": "Pylväskuvio näyttää julkisten menojen jakautumisen.",
+      "chart": {
+        "type": "bar",
+        "title": "Julkiset menot",
+        "xKey": "Kohde",
+        "yKeys": [
+          "Mrd €"
+        ],
+        "data": [
+          {
+            "Kohde": "Sosiaali",
+            "Mrd €": 32
+          },
+          {
+            "Kohde": "Terveys",
+            "Mrd €": 24
+          },
+          {
+            "Kohde": "Koulutus",
+            "Mrd €": 15
+          },
+          {
+            "Kohde": "Puolustus",
+            "Mrd €": 6
+          },
+          {
+            "Kohde": "Muut",
+            "Mrd €": 18
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Kohde",
+          "Mrd €"
+        ],
+        "rows": [
+          [
+            "Sosiaali",
+            "32"
+          ],
+          [
+            "Terveys",
+            "24"
+          ],
+          [
+            "Koulutus",
+            "15"
+          ],
+          [
+            "Puolustus",
+            "6"
+          ],
+          [
+            "Muut",
+            "18"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g009q1",
+          "question": "Mikä menokohde on suurin?",
+          "options": [
+            "Sosiaali",
+            "Terveys",
+            "Koulutus",
+            "Muut"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sosiaali on 32 mrd euroa."
+        },
+        {
+          "id": "g009q2",
+          "question": "Kuinka paljon sosiaali- ja terveysmenot ovat yhteensä?",
+          "options": [
+            "56 mrd €",
+            "32 mrd €",
+            "47 mrd €",
+            "95 mrd €"
+          ],
+          "correctIndex": 0,
+          "explanation": "32 + 24 = 56."
+        },
+        {
+          "id": "g009q3",
+          "question": "Miksi verot ovat tärkeitä tämän kuvion kannalta?",
+          "options": [
+            "Ne rahoittavat julkisia menoja",
+            "Ne poistavat menot",
+            "Ne ovat aina vapaaehtoisia",
+            "Ne mittaavat mediaania"
+          ],
+          "correctIndex": 0,
+          "explanation": "Julkiset menot rahoitetaan suurelta osin veroilla ja maksuilla."
+        }
+      ]
+    },
+    {
+      "id": "g010",
+      "title": "Lorenz-käyrä ja tuloerot",
+      "topic": "kestava_kehitys",
+      "source": "YH2 luku 5",
+      "intro": "Lorenz-käyrä kuvaa tulojen jakautumista. Mitä kauempana käyrä on tasasuhdan viivasta, sitä suuremmat tuloerot.",
+      "chart": {
+        "type": "line",
+        "title": "Lorenz-käyrä",
+        "xKey": "Väestö %",
+        "yKeys": [
+          "Tulot %",
+          "Tasajako"
+        ],
+        "data": [
+          {
+            "Väestö %": 0,
+            "Tulot %": 0,
+            "Tasajako": 0
+          },
+          {
+            "Väestö %": 20,
+            "Tulot %": 8,
+            "Tasajako": 20
+          },
+          {
+            "Väestö %": 40,
+            "Tulot %": 22,
+            "Tasajako": 40
+          },
+          {
+            "Väestö %": 60,
+            "Tulot %": 42,
+            "Tasajako": 60
+          },
+          {
+            "Väestö %": 80,
+            "Tulot %": 68,
+            "Tasajako": 80
+          },
+          {
+            "Väestö %": 100,
+            "Tulot %": 100,
+            "Tasajako": 100
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Väestö %",
+          "Tulot %",
+          "Tasajako"
+        ],
+        "rows": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "20",
+            "8",
+            "20"
+          ],
+          [
+            "40",
+            "22",
+            "40"
+          ],
+          [
+            "60",
+            "42",
+            "60"
+          ],
+          [
+            "80",
+            "68",
+            "80"
+          ],
+          [
+            "100",
+            "100",
+            "100"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g010q1",
+          "question": "Mitä käyrä kuvaa?",
+          "options": [
+            "Tulojen jakautumista",
+            "Inflaatiota",
+            "Korkoa korolle -kasvua",
+            "Todennäköisyyden komplementtia"
+          ],
+          "correctIndex": 0,
+          "explanation": "Lorenz-käyrä kuvaa kumulatiivista tulo-osuutta väestöosuuksittain."
+        },
+        {
+          "id": "g010q2",
+          "question": "Mitä täydellinen tasajako tarkoittaisi 40 % väestön kohdalla?",
+          "options": [
+            "40 % tuloista",
+            "22 % tuloista",
+            "60 % tuloista",
+            "100 % tuloista"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tasajaossa väestöosuus ja tulo-osuus ovat samat."
+        },
+        {
+          "id": "g010q3",
+          "question": "Mitä suurempi poikkeama tasajaosta tarkoittaa?",
+          "options": [
+            "Suurempia tuloeroja",
+            "Pienempää inflaatiota",
+            "Aina korkeampaa BKT:tä",
+            "Vahvempaa euroa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Lorenz-käyrän etäisyys tasajakoviivasta liittyy Gini-kertoimeen ja tuloeroihin."
+        }
+      ]
+    },
+    {
+      "id": "g011",
+      "title": "Todennäköisyysjakauma pylväinä",
+      "topic": "todennakoisyys",
+      "source": "EkonomiKirja 5.2",
+      "intro": "Satunnaismuuttuja X saa arvoja 0, 1, 2 ja 3 oheisilla todennäköisyyksillä.",
+      "chart": {
+        "type": "bar",
+        "title": "Todennäköisyysjakauma",
+        "xKey": "X",
+        "yKeys": [
+          "P(X)"
+        ],
+        "data": [
+          {
+            "X": 0,
+            "P(X)": 0.1
+          },
+          {
+            "X": 1,
+            "P(X)": 0.3
+          },
+          {
+            "X": 2,
+            "P(X)": 0.4
+          },
+          {
+            "X": 3,
+            "P(X)": 0.2
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "X",
+          "P(X)"
+        ],
+        "rows": [
+          [
+            "0",
+            "0,1"
+          ],
+          [
+            "1",
+            "0,3"
+          ],
+          [
+            "2",
+            "0,4"
+          ],
+          [
+            "3",
+            "0,2"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g011q1",
+          "question": "Mikä on todennäköisin arvo?",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "0"
+          ],
+          "correctIndex": 0,
+          "explanation": "Suurin todennäköisyys on 0,4 arvolla 2."
+        },
+        {
+          "id": "g011q2",
+          "question": "Mikä on P(X ≥ 2)?",
+          "options": [
+            "0,6",
+            "0,4",
+            "0,2",
+            "0,9"
+          ],
+          "correctIndex": 0,
+          "explanation": "P(2)+P(3)=0,4+0,2=0,6."
+        },
+        {
+          "id": "g011q3",
+          "question": "Mikä on jakauman todennäköisyyksien summa?",
+          "options": [
+            "1",
+            "0,9",
+            "1,2",
+            "0,4"
+          ],
+          "correctIndex": 0,
+          "explanation": "0,1+0,3+0,4+0,2=1."
+        }
+      ]
+    },
+    {
+      "id": "g012",
+      "title": "Korkoa korolle kuvaajana",
+      "topic": "talousmatematiikka",
+      "source": "EkonomiKirja 1.2",
+      "intro": "Kuvio vertaa yksinkertaista korkoa ja korkoa korolle -kasvua.",
+      "chart": {
+        "type": "line",
+        "title": "Pääoman kehitys, 1 000 € ja 6 %",
+        "xKey": "Vuosi",
+        "yKeys": [
+          "Yksinkertainen",
+          "Korkoa korolle"
+        ],
+        "data": [
+          {
+            "Vuosi": 0,
+            "Yksinkertainen": 1000,
+            "Korkoa korolle": 1000
+          },
+          {
+            "Vuosi": 1,
+            "Yksinkertainen": 1060,
+            "Korkoa korolle": 1060
+          },
+          {
+            "Vuosi": 2,
+            "Yksinkertainen": 1120,
+            "Korkoa korolle": 1123.6
+          },
+          {
+            "Vuosi": 3,
+            "Yksinkertainen": 1180,
+            "Korkoa korolle": 1191
+          },
+          {
+            "Vuosi": 4,
+            "Yksinkertainen": 1240,
+            "Korkoa korolle": 1262.5
+          }
+        ]
+      },
+      "table": {
+        "columns": [
+          "Vuosi",
+          "Yksinkertainen",
+          "Korkoa korolle"
+        ],
+        "rows": [
+          [
+            "0",
+            "1000",
+            "1000"
+          ],
+          [
+            "1",
+            "1060",
+            "1060"
+          ],
+          [
+            "2",
+            "1120",
+            "1123,6"
+          ],
+          [
+            "3",
+            "1180",
+            "1191,0"
+          ],
+          [
+            "4",
+            "1240",
+            "1262,5"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "id": "g012q1",
+          "question": "Milloin korkoa korolle -arvo alkaa ylittää yksinkertaisen koron?",
+          "options": [
+            "Vuonna 2",
+            "Vuonna 1",
+            "Vuonna 0",
+            "Ei koskaan"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vuonna 1 arvot ovat samat, vuonna 2 korkoa korolle on suurempi."
+        },
+        {
+          "id": "g012q2",
+          "question": "Miksi erotus kasvaa ajan myötä?",
+          "options": [
+            "Korko kertyy myös aiemmalle korolle",
+            "Korko poistuu pääomasta",
+            "Inflaatio on nolla",
+            "Mediaani kasvaa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Korkoa korolle -kasvussa korko lisätään pääomaan."
+        },
+        {
+          "id": "g012q3",
+          "question": "Mikä on 4 vuoden korkoa korolle -arvo taulukon mukaan?",
+          "options": [
+            "1262,5",
+            "1240",
+            "1191,0",
+            "1060"
+          ],
+          "correctIndex": 0,
+          "explanation": "Taulukon viimeinen rivi antaa arvon 1262,5."
+        }
+      ]
+    }
+  ]
+}

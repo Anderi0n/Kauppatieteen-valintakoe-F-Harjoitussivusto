@@ -1,0 +1,474 @@
+{
+  "metadata": {
+    "version": "1.0.0-sample",
+    "totalQuestions": 20,
+    "note": "Original sample practice questions. Copy to public/data/questions.json for local development.",
+    "scoring": {
+      "correct": 1,
+      "wrong": -0.5,
+      "blank": 0
+    },
+    "topics": [
+      "mikrotalous",
+      "makrotalous",
+      "tilastot",
+      "prosenttilasku",
+      "talousmatematiikka",
+      "todennakoisyys",
+      "kombinatoriikka",
+      "rahoitus",
+      "sijoittaminen",
+      "valuutta",
+      "kestava_kehitys",
+      "logiikka",
+      "yritysmuodot",
+      "markkinointi",
+      "kirjanpito",
+      "tyomarkkinat",
+      "ulkomaankauppa",
+      "verotus"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q629",
+      "topic": "mikrotalous",
+      "subtopic": "Markkinamuodot",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Mikä seuraavista kuvaa täydellisen kilpailun markkinoita?",
+      "options": [
+        "Harvoja myyjiä, erilaistettuja tuotteita ja hinnoitteluvaltaa",
+        "Yhdellä yrityksellä on koko markkinan hallinta",
+        "Monia myyjiä ja ostajia, homogeeninen tuote ja vapaa markkinoille tulo",
+        "Yritykset voivat ylläpitää taloudellista voittoa pitkällä aikavälillä"
+      ],
+      "correctIndex": 2,
+      "explanation": "Täydellisessä kilpailussa on monia myyjiä ja ostajia, homogeeninen tuote, vapaa tulo markkinoille ja poistu sieltä, sekä täydellinen informaatio. Yritykset ovat hinnanottajia.",
+      "calculation": null
+    },
+    {
+      "id": "q659",
+      "topic": "makrotalous",
+      "subtopic": "BKT",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "BKT (bruttokansantuote) menotasolta laskettuna koostuu seuraavista komponenteista:",
+      "options": [
+        "Tulot + investoinnit + vienti",
+        "Yksityinen kulutus (C) + investoinnit (I) + julkiset menot (G) + nettvienti (X-M)",
+        "Säästöt + kulutus + verot",
+        "Tuotanto + jakelu + kauppa"
+      ],
+      "correctIndex": 1,
+      "explanation": "BKT menotasolta = C + I + G + (X - M), missä C = yksityinen kulutus, I = investoinnit, G = julkiset menot, X = vienti ja M = tuonti.",
+      "calculation": null
+    },
+    {
+      "id": "q684",
+      "topic": "tilastot",
+      "subtopic": "Keskiluvut",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Aineisto: 4, 7, 7, 9, 13. Mitkä ovat keskiarvo, mediaani ja moodi?",
+      "options": [
+        "KA=8, mediaani=7, moodi=7",
+        "KA=7, mediaani=8, moodi=9",
+        "KA=9, mediaani=7, moodi=4",
+        "KA=8, mediaani=9, moodi=4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Keskiarvo = (4+7+7+9+13)/5 = 40/5 = 8. Mediaani = järjestetyn aineiston keskimmäinen arvo = 7. Moodi = useimmiten esiintyvä arvo = 7.",
+      "calculation": "KA=(4+7+7+9+13)/5=8; mediaani=7 (3. arvo); moodi=7"
+    },
+    {
+      "id": "q704",
+      "topic": "prosenttilasku",
+      "subtopic": "Prosenttimuutos",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Tuotteen hinta nousi 120 eurosta 150 euroon. Prosentuaalinen nousu on:",
+      "options": [
+        "30%",
+        "25%",
+        "20%",
+        "150%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prosenttimuutos = (uusi - vanha) / vanha × 100 = (150-120)/120 × 100 = 30/120 × 100 = 25%.",
+      "calculation": "(150-120)/120 × 100 = 25%"
+    },
+    {
+      "id": "q714",
+      "topic": "talousmatematiikka",
+      "subtopic": "Koronkorko",
+      "difficulty": "medium",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Sijoitat 4 000 € 5 vuodeksi 6% vuosikorolla koronkorkolaskennalla. Loppuarvo on:",
+      "options": [
+        "5 200 €",
+        "5 352,90 €",
+        "4 800 €",
+        "5 525,77 €"
+      ],
+      "correctIndex": 1,
+      "explanation": "Loppuarvo = 4 000 × 1,06⁵ = 4 000 × 1,33823 ≈ 5 352,90 €.",
+      "calculation": "4000 × 1,06⁵ = 4000 × 1,33823 ≈ 5352,90 €"
+    },
+    {
+      "id": "q726",
+      "topic": "todennakoisyys",
+      "subtopic": "Peruslaskut",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Kolikko heitetään 4 kertaa. Todennäköisyys saada täsmälleen 2 kruunaa on:",
+      "options": [
+        "1/4",
+        "3/8",
+        "1/2",
+        "6/16"
+      ],
+      "correctIndex": 1,
+      "explanation": "P(X=2) = C(4,2) × (1/2)² × (1/2)² = 6 × 1/4 × 1/4 = 6/16 = 3/8. Voidaan kirjoittaa myös 6/16.",
+      "calculation": "C(4,2)×(1/2)^4 = 6/16 = 3/8"
+    },
+    {
+      "id": "q734",
+      "topic": "kombinatoriikka",
+      "subtopic": "Permutaatiot",
+      "difficulty": "medium",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Kuinka monella tavalla 6 henkilöä voidaan asettaa jonoon?",
+      "options": [
+        "36",
+        "720",
+        "120",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "Permutaatioiden lukumäärä = 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720.",
+      "calculation": "6! = 720"
+    },
+    {
+      "id": "q740",
+      "topic": "rahoitus",
+      "subtopic": "Beta ja riski",
+      "difficulty": "medium",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Osakkeen beta on 1,4. Markkinat laskevat 10%. Osakekurssin odotettu muutos on:",
+      "options": [
+        "−10%",
+        "−14%",
+        "−1,4%",
+        "+14%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Beta kertoo osakkeen herkkyyden markkinaliikkeille. Beta 1,4 tarkoittaa, että kun markkinat laskevat 10%, osake laskee noin 1,4 × 10% = 14%.",
+      "calculation": "1,4 × (−10%) = −14%"
+    },
+    {
+      "id": "q755",
+      "topic": "sijoittaminen",
+      "subtopic": "Osinkotuotto",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Osakkeen hinta on 50 €. Yritys maksaa 2 € osinkoa per osake. Osinkotuotto on:",
+      "options": [
+        "2%",
+        "4%",
+        "25%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Osinkotuotto = osinko / osakkeen hinta = 2 / 50 = 0,04 = 4%.",
+      "calculation": "2/50 = 4%"
+    },
+    {
+      "id": "q765",
+      "topic": "valuutta",
+      "subtopic": "Valuuttakurssi",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Euron kurssi on 1 € = 1,08 $. Amerikkalainen tuote maksaa 162 $. Hinta euroina on:",
+      "options": [
+        "174,96 €",
+        "150,00 €",
+        "162,00 €",
+        "175,00 €"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hinta euroina = 162 / 1,08 = 150,00 €.",
+      "calculation": "162 / 1,08 = 150,00 €"
+    },
+    {
+      "id": "q773",
+      "topic": "kestava_kehitys",
+      "subtopic": "Ympäristötalous",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Pigouvian vero (Pigou-vero) on taloustieteellinen ratkaisu:",
+      "options": [
+        "Tulojen tasaamiseen",
+        "Negatiivisten ulkoisvaikutusten sisäistämiseen hinnoittelun kautta",
+        "Monopolien sääntelyyn",
+        "Viennin edistämiseen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pigou-vero asetetaan negatiivisen ulkoisvaikutuksen (esim. saastutus) aiheuttajalle. Vero nostaa tuotantokustannuksia yhteiskunnallisen haitan verran, jolloin markkinahinnat ottavat haitat huomioon.",
+      "calculation": null
+    },
+    {
+      "id": "q781",
+      "topic": "logiikka",
+      "subtopic": "Syllogismit",
+      "difficulty": "medium",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Syllogismi: 'Kaikki johtajat ovat päätöksentekijöitä. Kaikki päätöksentekijöitä ovat vastuullisia.' Mitä seuraa välttämättä?",
+      "options": [
+        "Kaikki vastuulliset ovat johtajia",
+        "Kaikki johtajat ovat vastuullisia",
+        "Jotkut johtajat eivät ole vastuullisia",
+        "Päätöksentekijät eivät ole johtajia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transitiivisuus: Jos A ⊆ B ja B ⊆ C, niin A ⊆ C. Johtajat ⊆ päätöksentekijät ⊆ vastuulliset → johtajat ⊆ vastuulliset.",
+      "calculation": null
+    },
+    {
+      "id": "q789",
+      "topic": "yritysmuodot",
+      "subtopic": "Vastuukysymykset",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Toiminimellä (yksityinen elinkeinonharjoittaja) toimivan yrittäjän vastuu on:",
+      "options": [
+        "Rajoitettu sijoitettuun pääomaan",
+        "Rajaton henkilökohtainen vastuu yrityksen veloista",
+        "Sama kuin osakeyhtiössä",
+        "Ei lainkaan vastuuta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yksityinen elinkeinonharjoittaja vastaa kaikista yrityksen sitoumuksista koko henkilökohtaisella omaisuudellaan. Toiminimessä ei ole erillistä oikeushenkilöä.",
+      "calculation": null
+    },
+    {
+      "id": "q797",
+      "topic": "markkinointi",
+      "subtopic": "4P-malli",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Markkinointimixin 4P-mallin neljä elementtiä ovat:",
+      "options": [
+        "Profit, People, Planet, Process",
+        "Product, Price, Place, Promotion",
+        "Plan, Process, Power, Performance",
+        "Product, Profit, Plan, People"
+      ],
+      "correctIndex": 1,
+      "explanation": "4P = Product (tuote), Price (hinta), Place (jakelu/saatavuus), Promotion (viestintä/markkinointiviestintä). McCarthy loi mallin 1960-luvulla.",
+      "calculation": null
+    },
+    {
+      "id": "q805",
+      "topic": "kirjanpito",
+      "subtopic": "Tase",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Taseen peruslaki on:",
+      "options": [
+        "Varat = Velat",
+        "Varat = Velat + Oma pääoma",
+        "Tulot = Menot",
+        "Liikevaihto = Tulos"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taseidentiteetti: Varat (assets) = Velat (liabilities) + Oma pääoma (equity). Yrityksen kaikki varat on rahoitettu joko velalla tai omistajien sijoituksilla.",
+      "calculation": null
+    },
+    {
+      "id": "q813",
+      "topic": "tyomarkkinat",
+      "subtopic": "Työttömyys",
+      "difficulty": "medium",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Kitkatyöttömyys (frictional unemployment) on luonteeltaan:",
+      "options": [
+        "Pysyvää ja rakenteellista",
+        "Lyhytaikaista ja liittyy työnhakuprosessiin — ei aina negatiivista",
+        "Suhdanneperäistä",
+        "Aina hallituksen aiheuttamaa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitkatyöttömyys syntyy, kun ihmiset siirtyvät työpaikasta toiseen tai etsivät ensimmäistä työtä. Se on normaali osa toimivaa työmarkkinaa ja osoittaa liikkuvuutta.",
+      "calculation": null
+    },
+    {
+      "id": "q819",
+      "topic": "ulkomaankauppa",
+      "subtopic": "Komparatiivinen etu",
+      "difficulty": "hard",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Maa A: 1 työtunti tuottaa 4 yksikköä vehnää tai 2 autoa. Maa B: 1 työtunti tuottaa 3 yksikköä vehnää tai 3 autoa. Kummalla maalla on komparatiivinen etu autoissa?",
+      "options": [
+        "Maalla A",
+        "Maalla B",
+        "Molemmilla",
+        "Kummallakaan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vaihtoehtoiskustannus (opportunity cost): Maa A: 1 auto = 2 vehnää. Maa B: 1 auto = 1 vehnä. Maa B:n vaihtoehtoiskustannus autoissa on alempi → B:llä komparatiivinen etu autoissa.",
+      "calculation": "Maa A: 1auto=2vehnää; Maa B: 1auto=1vehnä → B halvempi"
+    },
+    {
+      "id": "q823",
+      "topic": "verotus",
+      "subtopic": "Progressiivinen verotus",
+      "difficulty": "medium",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Marginaaliveroaste vs. efektiivinen veroaste: mikä pitää paikkansa?",
+      "options": [
+        "Ne ovat aina yhtä suuret",
+        "Marginaalivero on viimeisenä ansaitun euron veroaste; efektiivinen on kokonaisveron osuus kaikista tuloista",
+        "Efektiivinen on aina suurempi",
+        "Marginaalivero koskee vain yrittäjiä"
+      ],
+      "correctIndex": 1,
+      "explanation": "Progressiivisessa verotuksessa marginaaliaste (seuraavan euron veroaste) on korkeampi kuin efektiivinen aste (maksettu vero / tulot). Esim. marginaali 40%, efektiivinen 25%.",
+      "calculation": null
+    },
+    {
+      "id": "q630",
+      "topic": "mikrotalous",
+      "subtopic": "Hintajousto",
+      "difficulty": "medium",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Hyödykkeen hinta nousee 8 % ja kysytty määrä laskee 4 %. Kysynnän hintajousto on:",
+      "options": [
+        "-0,5",
+        "-2,0",
+        "+0,5",
+        "-0,08"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hintajousto Ed = %ΔQ / %ΔP = -4% / 8% = -0,5. Koska |Ed| < 1, kysyntä on jäykkää (inelastic).",
+      "calculation": "Ed = -4% / 8% = -0,5"
+    },
+    {
+      "id": "q660",
+      "topic": "makrotalous",
+      "subtopic": "Inflaatio",
+      "difficulty": "easy",
+      "isTrap": false,
+      "source": {
+        "book": "Harjoituskysymys"
+      },
+      "context": null,
+      "missingContext": false,
+      "question": "Disinflaatio eroaa deflaatiosta siten, että:",
+      "options": [
+        "Disinflaatio tarkoittaa hintojen laskua, deflaatio inflaation hidastumista",
+        "Disinflaatio tarkoittaa inflaatiovauhdin hidastumista, deflaatio hintojen absoluuttista laskua",
+        "Ne ovat sama asia eri termeillä",
+        "Disinflaatio on aina pahempaa kuin deflaatio"
+      ],
+      "correctIndex": 1,
+      "explanation": "Disinflaatiossa inflaatio jatkuu, mutta hidastuu (esim. 5% → 2%). Deflaatiossa yleinen hintataso laskee (negatiivinen inflaatio). Deflaatio on usein haitallisempaa, koska se voi johtaa kulutuksen lykkäämiseen.",
+      "calculation": null
+    }
+  ]
+}

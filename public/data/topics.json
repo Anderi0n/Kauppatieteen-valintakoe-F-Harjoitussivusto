@@ -1,0 +1,1544 @@
+{
+  "metadata": {
+    "version": "1.2.0",
+    "totalTopics": 54,
+    "completionPercentage": 33,
+    "examDate": "2026-06-03",
+    "phases": [
+      {
+        "phase": "A",
+        "name": "Prosenttimaratoni",
+        "duration": "3 päivää",
+        "status": "next"
+      },
+      {
+        "phase": "B",
+        "name": "Uusi teoria osa 1",
+        "duration": "7 päivää",
+        "status": "pending"
+      },
+      {
+        "phase": "C",
+        "name": "Uusi teoria osa 2",
+        "duration": "7 päivää",
+        "status": "pending"
+      },
+      {
+        "phase": "D",
+        "name": "Matematiikan loppuveto",
+        "duration": "5 päivää",
+        "status": "pending"
+      },
+      {
+        "phase": "E",
+        "name": "Täydet koesimulaatiot",
+        "duration": "10 päivää",
+        "status": "pending"
+      },
+      {
+        "phase": "F",
+        "name": "Kertaus & strategia",
+        "duration": "10 päivää",
+        "status": "pending"
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "mikro-1",
+      "category": "mikrotalous",
+      "name": "Kysyntä ja tarjonta",
+      "status": "completed",
+      "source": "YH2 luku 6, EkonomiKirja 2.2",
+      "summary": "Kysyntälaki: hinta ↑ → kysyntä ↓. Tarjontalaki: hinta ↑ → tarjonta ↑. Markkinatasapaino. Käyrien siirtymät vs liike pitkin käyrää.",
+      "keyTerms": [
+        "kysyntäkäyrä",
+        "tarjontakäyrä",
+        "markkinatasapaino",
+        "ylijäämä",
+        "vajaus"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Kysyntä ja tarjonta: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "mikro-2",
+      "category": "mikrotalous",
+      "name": "Hintajousto",
+      "status": "completed",
+      "source": "YH2 luku 7",
+      "summary": "Ed = %ΔQ/%ΔP. |Ed|>1 joustava, |Ed|<1 joustamaton. Ristijousto, tulojousto.",
+      "keyTerms": [
+        "hintajousto",
+        "ristijousto",
+        "tulojousto"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Hintajousto: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "mikro-3",
+      "category": "mikrotalous",
+      "name": "Hintakatto ja -kantti",
+      "status": "completed",
+      "source": "YH2 luku 7",
+      "summary": "Hintakatto (alle markkinahinnan) → pula. Hintakantti (yli markkinahinnan, esim. minimipalkka) → ylijäämä.",
+      "keyTerms": [
+        "hintakatto",
+        "hintakantti",
+        "minimipalkka"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Hintakatto ja -kantti: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "mikro-4",
+      "category": "mikrotalous",
+      "name": "Markkinamuodot",
+      "status": "completed",
+      "source": "YH2 luku 7",
+      "summary": "Täyd. kilpailu, monop. kilpailu (differentioitu), oligopoli, monopoli. Kartelli laitonta.",
+      "keyTerms": [
+        "täydellinen kilpailu",
+        "monopolistinen kilpailu",
+        "oligopoli",
+        "monopoli",
+        "kartelli"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Markkinamuodot: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "mikro-5",
+      "category": "mikrotalous",
+      "name": "Yritysmuodot",
+      "status": "completed",
+      "source": "YH2 luku 8",
+      "summary": "Tmi (1 hlö, rajaton), Ay (2+, rajaton kaikille), Ky (vastuunal. rajaton, äänetön rajattu), Oy (rajattu), Osuuskunta (rajattu).",
+      "keyTerms": [
+        "toiminimi",
+        "avoin yhtiö",
+        "kommandiittiyhtiö",
+        "osakeyhtiö",
+        "osuuskunta"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Yritysmuodot: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "makro-1",
+      "category": "makrotalous",
+      "name": "BKT ja kansantalous",
+      "status": "completed",
+      "source": "YH2 luvut 4, 5",
+      "summary": "BKT = C+I+G+(X−M). Nimellinen vs reaalinen. BKT (alue) vs BKTL (kansalaiset).",
+      "keyTerms": [
+        "BKT",
+        "BKTL",
+        "huoltotase"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "BKT ja kansantalous: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "makro-2",
+      "category": "makrotalous",
+      "name": "Inflaatio ja KHI",
+      "status": "completed",
+      "source": "YH2 luku 5",
+      "summary": "Inflaatio = (KHI₂−KHI₁)/KHI₁ × 100. Demand-pull vs cost-push. Reaalikorko = nimelinen − inflaatio.",
+      "keyTerms": [
+        "inflaatio",
+        "deflaatio",
+        "KHI",
+        "reaalikorko"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "Inflaatio ja KHI: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "makro-3",
+      "category": "makrotalous",
+      "name": "EKP ja rahapolitiikka",
+      "status": "completed",
+      "source": "YH2 luku 13",
+      "summary": "EKP:n tehtävä = hintavakaus ~2 %. Keinoja: ohjauskorko, QE. Elvytys: korko↓. Kiristys: korko↑.",
+      "keyTerms": [
+        "EKP",
+        "ohjauskorko",
+        "QE",
+        "Euribor"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "EKP ja rahapolitiikka: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "makro-4",
+      "category": "makrotalous",
+      "name": "Suhdannevaihtelut",
+      "status": "missing",
+      "source": "YH2 luku 16",
+      "summary": "Nousukausi → ylikuumentuminen → taantuma → lama → elpyminen. Indikaattorit: BKT, työttömyys, kuluttajaluottamus.",
+      "keyTerms": [
+        "nousukausi",
+        "taantuma",
+        "lama",
+        "elpyminen"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "Suhdannevaihtelut: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "makro-5",
+      "category": "makrotalous",
+      "name": "Työttömyys",
+      "status": "missing",
+      "source": "YH2 luku 18",
+      "summary": "Tyypit: kitka, rakenteellinen, suhdanne, kausi. Työttömyysaste vs työllisyysaste.",
+      "keyTerms": [
+        "kitkatyöttömyys",
+        "rakenteellinen",
+        "suhdannetyöttömyys"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "Työttömyys: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "makro-6",
+      "category": "makrotalous",
+      "name": "Talouspolitiikan koulukunnat",
+      "status": "missing",
+      "source": "YH2 luvut 20-21",
+      "summary": "Keynesiläisyys, Monetarismi, Uusklassinen. Laffer-käyrä.",
+      "keyTerms": [
+        "Keynes",
+        "Friedman",
+        "monetarismi",
+        "Laffer"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "Talouspolitiikan koulukunnat: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "tilasto-1",
+      "category": "tilastot",
+      "name": "Keskiluvut",
+      "status": "completed",
+      "source": "EkonomiKirja 2.3",
+      "summary": "Keskiarvo (vääristyy), Mediaani (kestää ääriarvoja), Moodi. Vinoissa: Mo<Md<x̄ (oikealle vino).",
+      "keyTerms": [
+        "keskiarvo",
+        "mediaani",
+        "moodi"
+      ],
+      "theory": [
+        "Tilastotehtävässä ensimmäinen työ on tunnistaa muuttuja, asteikko ja havaintojen määrä. Sen jälkeen valitaan oikea tunnusluku: sijaintia kuvaavat keskiluvut, vaihtelua hajontaluvut.",
+        "Kuvioissa ja taulukoissa akselit, yksiköt ja luokittelut määräävät tulkinnan. Älä tulkitse prosenttilukuja absoluuttisina määrinä ilman kokonaismäärää."
+      ],
+      "example": {
+        "prompt": "Keskiluvut: Aineisto 2, 3, 3, 4, 18.",
+        "solution": "Moodi on 3, mediaani on 3 ja keskiarvo on 6. Ääriarvo 18 vetää keskiarvoa ylöspäin, joten mediaani voi kuvata tyypillistä arvoa paremmin."
+      },
+      "howToPractice": [
+        "Tunnista, kysytäänkö keskilukua, hajontaa vai riippuvuutta.",
+        "Kirjoita kaava ennen numeroiden sijoittamista.",
+        "Selitä sanallisesti, mitä saatu luku tarkoittaa aineistossa."
+      ],
+      "commonTrap": "Yleinen ansa: sekoitat varianssin ja keskihajonnan tai päätät korrelaatiosta kausaalisuuden."
+    },
+    {
+      "id": "tilasto-2",
+      "category": "tilastot",
+      "name": "Hajontaluvut",
+      "status": "completed",
+      "source": "EkonomiKirja 2.4",
+      "summary": "Vaihteluväli, IQR (sisältää 50 %), Varianssi s², Keskihajonta s. Z-score = (x−x̄)/s.",
+      "keyTerms": [
+        "vaihteluväli",
+        "IQR",
+        "varianssi",
+        "keskihajonta",
+        "z-score"
+      ],
+      "theory": [
+        "Tilastotehtävässä ensimmäinen työ on tunnistaa muuttuja, asteikko ja havaintojen määrä. Sen jälkeen valitaan oikea tunnusluku: sijaintia kuvaavat keskiluvut, vaihtelua hajontaluvut.",
+        "Kuvioissa ja taulukoissa akselit, yksiköt ja luokittelut määräävät tulkinnan. Älä tulkitse prosenttilukuja absoluuttisina määrinä ilman kokonaismäärää."
+      ],
+      "example": {
+        "prompt": "Hajontaluvut: Aineisto 2, 3, 3, 4, 18.",
+        "solution": "Moodi on 3, mediaani on 3 ja keskiarvo on 6. Ääriarvo 18 vetää keskiarvoa ylöspäin, joten mediaani voi kuvata tyypillistä arvoa paremmin."
+      },
+      "howToPractice": [
+        "Tunnista, kysytäänkö keskilukua, hajontaa vai riippuvuutta.",
+        "Kirjoita kaava ennen numeroiden sijoittamista.",
+        "Selitä sanallisesti, mitä saatu luku tarkoittaa aineistossa."
+      ],
+      "commonTrap": "Yleinen ansa: sekoitat varianssin ja keskihajonnan tai päätät korrelaatiosta kausaalisuuden."
+    },
+    {
+      "id": "tilasto-3",
+      "category": "tilastot",
+      "name": "Normaalijakauma",
+      "status": "completed",
+      "source": "EkonomiKirja 6.2",
+      "summary": "Symmetrinen kellomuoto. ±1σ=68 %, ±2σ=95 %, ±3σ=99,7 %.",
+      "keyTerms": [
+        "normaalijakauma",
+        "kellomuoto",
+        "normitus"
+      ],
+      "theory": [
+        "Tilastotehtävässä ensimmäinen työ on tunnistaa muuttuja, asteikko ja havaintojen määrä. Sen jälkeen valitaan oikea tunnusluku: sijaintia kuvaavat keskiluvut, vaihtelua hajontaluvut.",
+        "Kuvioissa ja taulukoissa akselit, yksiköt ja luokittelut määräävät tulkinnan. Älä tulkitse prosenttilukuja absoluuttisina määrinä ilman kokonaismäärää."
+      ],
+      "example": {
+        "prompt": "Normaalijakauma: Aineisto 2, 3, 3, 4, 18.",
+        "solution": "Moodi on 3, mediaani on 3 ja keskiarvo on 6. Ääriarvo 18 vetää keskiarvoa ylöspäin, joten mediaani voi kuvata tyypillistä arvoa paremmin."
+      },
+      "howToPractice": [
+        "Tunnista, kysytäänkö keskilukua, hajontaa vai riippuvuutta.",
+        "Kirjoita kaava ennen numeroiden sijoittamista.",
+        "Selitä sanallisesti, mitä saatu luku tarkoittaa aineistossa."
+      ],
+      "commonTrap": "Yleinen ansa: sekoitat varianssin ja keskihajonnan tai päätät korrelaatiosta kausaalisuuden."
+    },
+    {
+      "id": "tilasto-4",
+      "category": "tilastot",
+      "name": "Korrelaatio ja regressio",
+      "status": "completed",
+      "source": "EkonomiKirja 3.2",
+      "summary": "r ∈ [−1,1]. Lineaarinen regressio y = a+bx. R² = r². Korrelaatio ≠ kausaalisuus.",
+      "keyTerms": [
+        "korrelaatio",
+        "regressio",
+        "selitysaste R²"
+      ],
+      "theory": [
+        "Tilastotehtävässä ensimmäinen työ on tunnistaa muuttuja, asteikko ja havaintojen määrä. Sen jälkeen valitaan oikea tunnusluku: sijaintia kuvaavat keskiluvut, vaihtelua hajontaluvut.",
+        "Kuvioissa ja taulukoissa akselit, yksiköt ja luokittelut määräävät tulkinnan. Älä tulkitse prosenttilukuja absoluuttisina määrinä ilman kokonaismäärää."
+      ],
+      "example": {
+        "prompt": "Korrelaatio ja regressio: Aineisto 2, 3, 3, 4, 18.",
+        "solution": "Moodi on 3, mediaani on 3 ja keskiarvo on 6. Ääriarvo 18 vetää keskiarvoa ylöspäin, joten mediaani voi kuvata tyypillistä arvoa paremmin."
+      },
+      "howToPractice": [
+        "Tunnista, kysytäänkö keskilukua, hajontaa vai riippuvuutta.",
+        "Kirjoita kaava ennen numeroiden sijoittamista.",
+        "Selitä sanallisesti, mitä saatu luku tarkoittaa aineistossa."
+      ],
+      "commonTrap": "Yleinen ansa: sekoitat varianssin ja keskihajonnan tai päätät korrelaatiosta kausaalisuuden."
+    },
+    {
+      "id": "tilasto-5",
+      "category": "tilastot",
+      "name": "Kuvioiden tulkinta",
+      "status": "partial",
+      "source": "YH2 kuviotehtävät",
+      "summary": "4-askel: otsikko → akselit → selitteet → yleiskehitys → tarkat luvut.",
+      "keyTerms": [
+        "histogrammi",
+        "viivakuvio",
+        "hajontakuvio"
+      ],
+      "theory": [
+        "Tilastotehtävässä ensimmäinen työ on tunnistaa muuttuja, asteikko ja havaintojen määrä. Sen jälkeen valitaan oikea tunnusluku: sijaintia kuvaavat keskiluvut, vaihtelua hajontaluvut.",
+        "Kuvioissa ja taulukoissa akselit, yksiköt ja luokittelut määräävät tulkinnan. Älä tulkitse prosenttilukuja absoluuttisina määrinä ilman kokonaismäärää."
+      ],
+      "example": {
+        "prompt": "Kuvioiden tulkinta: Aineisto 2, 3, 3, 4, 18.",
+        "solution": "Moodi on 3, mediaani on 3 ja keskiarvo on 6. Ääriarvo 18 vetää keskiarvoa ylöspäin, joten mediaani voi kuvata tyypillistä arvoa paremmin."
+      },
+      "howToPractice": [
+        "Tunnista, kysytäänkö keskilukua, hajontaa vai riippuvuutta.",
+        "Kirjoita kaava ennen numeroiden sijoittamista.",
+        "Selitä sanallisesti, mitä saatu luku tarkoittaa aineistossa."
+      ],
+      "commonTrap": "Yleinen ansa: sekoitat varianssin ja keskihajonnan tai päätät korrelaatiosta kausaalisuuden."
+    },
+    {
+      "id": "tn-1",
+      "category": "todennakoisyys",
+      "name": "Todennäköisyyden perusteet",
+      "status": "completed",
+      "source": "EkonomiKirja 4",
+      "summary": "Klassinen P(A) = suotuisat/kaikki. Komplementti, tulosääntö, yhteenlasku.",
+      "keyTerms": [
+        "todennäköisyys",
+        "komplementti",
+        "tulosääntö"
+      ],
+      "theory": [
+        "Todennäköisyydessä määrittele ensin perusjoukko ja tapahtuma. Klassinen todennäköisyys toimii, kun alkeistapaukset ovat yhtä todennäköisiä.",
+        "Laskusäännöt riippuvat suhteesta: riippumattomille kerrotaan, vaihtoehtoisille tapahtumille summataan ja päällekkäisyys vähennetään."
+      ],
+      "example": {
+        "prompt": "Todennäköisyyden perusteet: P(A)=0,4, P(B)=0,3 ja P(A∩B)=0,1.",
+        "solution": "Todennäköisyys A tai B on 0,4 + 0,3 − 0,1 = 0,6. Leikkaus vähennetään, koska se tuli summassa kahdesti."
+      },
+      "howToPractice": [
+        "Piirrä tarvittaessa pieni joukko- tai puukaavio.",
+        "Tarkista, ovatko tapahtumat riippumattomia, poissulkevia vai päällekkäisiä.",
+        "Ehdollisessa todennäköisyydessä varmista, mikä on ehto."
+      ],
+      "commonTrap": "Yleinen ansa: lasket P(A|B) kuin se olisi sama asia kuin P(B|A)."
+    },
+    {
+      "id": "tn-2",
+      "category": "todennakoisyys",
+      "name": "Ehdollinen todennäköisyys",
+      "status": "partial",
+      "source": "EkonomiKirja 4.3",
+      "summary": "P(A|B) = P(A∩B)/P(B). P(A|B) ≠ P(B|A) yleensä.",
+      "keyTerms": [
+        "ehdollinen",
+        "Bayes"
+      ],
+      "theory": [
+        "Todennäköisyydessä määrittele ensin perusjoukko ja tapahtuma. Klassinen todennäköisyys toimii, kun alkeistapaukset ovat yhtä todennäköisiä.",
+        "Laskusäännöt riippuvat suhteesta: riippumattomille kerrotaan, vaihtoehtoisille tapahtumille summataan ja päällekkäisyys vähennetään."
+      ],
+      "example": {
+        "prompt": "Ehdollinen todennäköisyys: P(A)=0,4, P(B)=0,3 ja P(A∩B)=0,1.",
+        "solution": "Todennäköisyys A tai B on 0,4 + 0,3 − 0,1 = 0,6. Leikkaus vähennetään, koska se tuli summassa kahdesti."
+      },
+      "howToPractice": [
+        "Piirrä tarvittaessa pieni joukko- tai puukaavio.",
+        "Tarkista, ovatko tapahtumat riippumattomia, poissulkevia vai päällekkäisiä.",
+        "Ehdollisessa todennäköisyydessä varmista, mikä on ehto."
+      ],
+      "commonTrap": "Yleinen ansa: lasket P(A|B) kuin se olisi sama asia kuin P(B|A)."
+    },
+    {
+      "id": "tn-3",
+      "category": "todennakoisyys",
+      "name": "Binomitodennäköisyys",
+      "status": "partial",
+      "source": "EkonomiKirja 5.3",
+      "summary": "P(X=k) = C(n,k)·pᵏ·(1−p)ⁿ⁻ᵏ. Riippumattomille toistoille.",
+      "keyTerms": [
+        "binomi",
+        "toistokoe"
+      ],
+      "theory": [
+        "Todennäköisyydessä määrittele ensin perusjoukko ja tapahtuma. Klassinen todennäköisyys toimii, kun alkeistapaukset ovat yhtä todennäköisiä.",
+        "Laskusäännöt riippuvat suhteesta: riippumattomille kerrotaan, vaihtoehtoisille tapahtumille summataan ja päällekkäisyys vähennetään."
+      ],
+      "example": {
+        "prompt": "Binomitodennäköisyys: P(A)=0,4, P(B)=0,3 ja P(A∩B)=0,1.",
+        "solution": "Todennäköisyys A tai B on 0,4 + 0,3 − 0,1 = 0,6. Leikkaus vähennetään, koska se tuli summassa kahdesti."
+      },
+      "howToPractice": [
+        "Piirrä tarvittaessa pieni joukko- tai puukaavio.",
+        "Tarkista, ovatko tapahtumat riippumattomia, poissulkevia vai päällekkäisiä.",
+        "Ehdollisessa todennäköisyydessä varmista, mikä on ehto."
+      ],
+      "commonTrap": "Yleinen ansa: lasket P(A|B) kuin se olisi sama asia kuin P(B|A)."
+    },
+    {
+      "id": "kombi-1",
+      "category": "kombinatoriikka",
+      "name": "Permutaatio ja kombinaatio",
+      "status": "completed",
+      "source": "EkonomiKirja 5.1",
+      "summary": "Permutaatio: P(n)=n! (järjestys merkitsee). Kombinaatio: C(n,k) (järjestys ei merkitse).",
+      "keyTerms": [
+        "permutaatio",
+        "kombinaatio"
+      ],
+      "theory": [
+        "Kombinatoriikassa tärkein päätös on, merkitseekö järjestys. Jos järjestys merkitsee, käytä permutaatioita tai kertolaskuperiaatetta. Jos ei merkitse, käytä kombinaatioita.",
+        "Tee valintatilanne vaiheiksi: montako vaihtoehtoa on ensimmäisessä vaiheessa, montako toisessa, ja väheneekö määrä valintojen jälkeen."
+      ],
+      "example": {
+        "prompt": "Permutaatio ja kombinaatio: Kuudesta henkilöstä valitaan puheenjohtaja ja sihteeri.",
+        "solution": "Järjestys/rooli merkitsee: puheenjohtajaksi 6 vaihtoehtoa ja sihteeriksi 5, yhteensä 6 × 5 = 30."
+      },
+      "howToPractice": [
+        "Kysy aina: ovatko roolit erilaisia vai muodostetaanko vain ryhmä?",
+        "Jos sama valinta lasketaan monta kertaa, jaa kertomalla syntynyt ylimääräinen järjestysten määrä pois.",
+        "Testaa pienellä esimerkillä, jos kaava tuntuu epävarmalta."
+      ],
+      "commonTrap": "Yleinen ansa: käytät permutaatiota ryhmävalinnassa, vaikka järjestyksellä ei ole merkitystä."
+    },
+    {
+      "id": "kombi-2",
+      "category": "kombinatoriikka",
+      "name": "Geometrinen sarja",
+      "status": "completed",
+      "source": "EkonomiKirja",
+      "summary": "S = a(qⁿ−1)/(q−1). Erikoistapaus a=1, q=2 → S = 2ⁿ−1.",
+      "keyTerms": [
+        "geometrinen sarja",
+        "summa"
+      ],
+      "theory": [
+        "Kombinatoriikassa tärkein päätös on, merkitseekö järjestys. Jos järjestys merkitsee, käytä permutaatioita tai kertolaskuperiaatetta. Jos ei merkitse, käytä kombinaatioita.",
+        "Tee valintatilanne vaiheiksi: montako vaihtoehtoa on ensimmäisessä vaiheessa, montako toisessa, ja väheneekö määrä valintojen jälkeen."
+      ],
+      "example": {
+        "prompt": "Geometrinen sarja: Kuudesta henkilöstä valitaan puheenjohtaja ja sihteeri.",
+        "solution": "Järjestys/rooli merkitsee: puheenjohtajaksi 6 vaihtoehtoa ja sihteeriksi 5, yhteensä 6 × 5 = 30."
+      },
+      "howToPractice": [
+        "Kysy aina: ovatko roolit erilaisia vai muodostetaanko vain ryhmä?",
+        "Jos sama valinta lasketaan monta kertaa, jaa kertomalla syntynyt ylimääräinen järjestysten määrä pois.",
+        "Testaa pienellä esimerkillä, jos kaava tuntuu epävarmalta."
+      ],
+      "commonTrap": "Yleinen ansa: käytät permutaatiota ryhmävalinnassa, vaikka järjestyksellä ei ole merkitystä."
+    },
+    {
+      "id": "prosentti-1",
+      "category": "prosenttilasku",
+      "name": "Prosentin perusteet",
+      "status": "partial",
+      "source": "EkonomiKirja 1.1",
+      "summary": "Prosentti = sadasosa. Prosenttikerroin = p/100. Prosenttiyksikkö ≠ Prosentti!",
+      "keyTerms": [
+        "prosentti",
+        "prosenttiyksikkö",
+        "prosenttikerroin"
+      ],
+      "theory": [
+        "Aloita aina etsimällä perusarvo eli se luku, johon verrataan. Prosentti on suhde, joten sama numeromuutos voi olla eri prosentti eri perusarvolla.",
+        "Muunna prosentit kertoimiksi ennen laskua. Korotus 12 % on kerroin 1,12, alennus 12 % on kerroin 0,88 ja osuus 12 % on kerroin 0,12."
+      ],
+      "example": {
+        "prompt": "Prosentin perusteet: Hinta nousee 80 eurosta 92 euroon.",
+        "solution": "Muutos on 12 euroa ja perusarvo 80 euroa, joten muutosprosentti on 12 / 80 × 100 = 15 %. Älä jaa uudella hinnalla."
+      },
+      "howToPractice": [
+        "Kirjoita ensin perusarvo näkyviin.",
+        "Muuta prosentit desimaalikertoimiksi.",
+        "Tarkista lopuksi, kysyttiinkö prosenttia vai prosenttiyksikköä."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät alennusprosentin takaisin, vaikka alkuperäinen arvo pitää ratkaista jakamalla jäljelle jääneellä kertoimella."
+    },
+    {
+      "id": "prosentti-2",
+      "category": "prosenttilasku",
+      "name": "ALV-laskenta",
+      "status": "partial",
+      "source": "EkonomiKirja 1.1",
+      "summary": "Verollinen = veroton × (1+ALV). Veroton = verollinen / (1+ALV). ALV-kannat: 25,5 %, 14 %, 10 %.",
+      "keyTerms": [
+        "ALV",
+        "veroton",
+        "verollinen"
+      ],
+      "theory": [
+        "Aloita aina etsimällä perusarvo eli se luku, johon verrataan. Prosentti on suhde, joten sama numeromuutos voi olla eri prosentti eri perusarvolla.",
+        "Muunna prosentit kertoimiksi ennen laskua. Korotus 12 % on kerroin 1,12, alennus 12 % on kerroin 0,88 ja osuus 12 % on kerroin 0,12."
+      ],
+      "example": {
+        "prompt": "ALV-laskenta: Hinta nousee 80 eurosta 92 euroon.",
+        "solution": "Muutos on 12 euroa ja perusarvo 80 euroa, joten muutosprosentti on 12 / 80 × 100 = 15 %. Älä jaa uudella hinnalla."
+      },
+      "howToPractice": [
+        "Kirjoita ensin perusarvo näkyviin.",
+        "Muuta prosentit desimaalikertoimiksi.",
+        "Tarkista lopuksi, kysyttiinkö prosenttia vai prosenttiyksikköä."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät alennusprosentin takaisin, vaikka alkuperäinen arvo pitää ratkaista jakamalla jäljelle jääneellä kertoimella."
+    },
+    {
+      "id": "prosentti-3",
+      "category": "prosenttilasku",
+      "name": "Peräkkäiset muutokset",
+      "status": "partial",
+      "source": "EkonomiKirja 1.1",
+      "summary": "Useat muutokset KERROTAAN. +20% sitten −20% ei palauta hintaa.",
+      "keyTerms": [
+        "peräkkäiset",
+        "kerroin"
+      ],
+      "theory": [
+        "Aloita aina etsimällä perusarvo eli se luku, johon verrataan. Prosentti on suhde, joten sama numeromuutos voi olla eri prosentti eri perusarvolla.",
+        "Muunna prosentit kertoimiksi ennen laskua. Korotus 12 % on kerroin 1,12, alennus 12 % on kerroin 0,88 ja osuus 12 % on kerroin 0,12."
+      ],
+      "example": {
+        "prompt": "Peräkkäiset muutokset: Hinta nousee 80 eurosta 92 euroon.",
+        "solution": "Muutos on 12 euroa ja perusarvo 80 euroa, joten muutosprosentti on 12 / 80 × 100 = 15 %. Älä jaa uudella hinnalla."
+      },
+      "howToPractice": [
+        "Kirjoita ensin perusarvo näkyviin.",
+        "Muuta prosentit desimaalikertoimiksi.",
+        "Tarkista lopuksi, kysyttiinkö prosenttia vai prosenttiyksikköä."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät alennusprosentin takaisin, vaikka alkuperäinen arvo pitää ratkaista jakamalla jäljelle jääneellä kertoimella."
+    },
+    {
+      "id": "talousmat-1",
+      "category": "talousmatematiikka",
+      "name": "Korkoa korolle",
+      "status": "partial",
+      "source": "EkonomiKirja 1.2",
+      "summary": "FV = PV(1+r)ⁿ. Yksinkertainen korko: FV = PV(1+rn).",
+      "keyTerms": [
+        "korkoa korolle",
+        "yksinkertainen korko"
+      ],
+      "theory": [
+        "Talousmatematiikan tehtävissä aika ja korkokerroin ratkaisevat. Korkoa korolle -tilanteessa korko lisätään pääomaan, joten muutos kertautuu.",
+        "Reaalisissa muutoksissa erottele nimellinen muutos ja hintatason muutos. Ostovoima riippuu siitä, mitä rahalla saa, ei vain siitä, montako euroa on tilillä."
+      ],
+      "example": {
+        "prompt": "Korkoa korolle: 1 000 euroa kasvaa 4 % vuodessa kolme vuotta.",
+        "solution": "Korkoa korolle: 1000 × 1,04^3 = 1124,86 euroa. Yksinkertainen korko olisi eri asia: 1000 × (1 + 0,04 × 3)."
+      },
+      "howToPractice": [
+        "Merkitse PV, FV, korko ja aika.",
+        "Päätä, onko kyse yksinkertaisesta korosta vai korkoa korolle -kasvusta.",
+        "Jos tehtävässä on inflaatio, laske reaalinen muutos jakamalla kertoimet."
+      ],
+      "commonTrap": "Yleinen ansa: käytät yksinkertaista korkoa, vaikka tehtävässä korko lisätään pääomaan jokaisella jaksolla."
+    },
+    {
+      "id": "talousmat-2",
+      "category": "talousmatematiikka",
+      "name": "Reaalimuutos & indeksit",
+      "status": "missing",
+      "source": "EkonomiKirja 1.2",
+      "summary": "Reaalimuutos = (1+nim.)/(1+infl.) − 1. Sääntö 70: tuplaantumisaika ≈ 70/kasvu%.",
+      "keyTerms": [
+        "reaalimuutos",
+        "indeksi",
+        "sääntö 70"
+      ],
+      "theory": [
+        "Talousmatematiikan tehtävissä aika ja korkokerroin ratkaisevat. Korkoa korolle -tilanteessa korko lisätään pääomaan, joten muutos kertautuu.",
+        "Reaalisissa muutoksissa erottele nimellinen muutos ja hintatason muutos. Ostovoima riippuu siitä, mitä rahalla saa, ei vain siitä, montako euroa on tilillä."
+      ],
+      "example": {
+        "prompt": "Reaalimuutos & indeksit: 1 000 euroa kasvaa 4 % vuodessa kolme vuotta.",
+        "solution": "Korkoa korolle: 1000 × 1,04^3 = 1124,86 euroa. Yksinkertainen korko olisi eri asia: 1000 × (1 + 0,04 × 3)."
+      },
+      "howToPractice": [
+        "Merkitse PV, FV, korko ja aika.",
+        "Päätä, onko kyse yksinkertaisesta korosta vai korkoa korolle -kasvusta.",
+        "Jos tehtävässä on inflaatio, laske reaalinen muutos jakamalla kertoimet."
+      ],
+      "commonTrap": "Yleinen ansa: käytät yksinkertaista korkoa, vaikka tehtävässä korko lisätään pääomaan jokaisella jaksolla."
+    },
+    {
+      "id": "ulkomaa-1",
+      "category": "ulkomaankauppa",
+      "name": "Vaihtotase",
+      "status": "missing",
+      "source": "YH2 luku 9",
+      "summary": "Vaihtotase = Kauppa + Palvelu + Ensitulo + Tulojen uudelleenjaon tase. Kauppatase = vienti − tuonti.",
+      "keyTerms": [
+        "vaihtotase",
+        "kauppatase",
+        "palvelutase"
+      ],
+      "theory": [
+        "Ulkomaankauppa perustuu erikoistumiseen ja suhteelliseen etuun. Maa voi hyötyä kaupasta, vaikka toinen maa olisi absoluuttisesti tehokkaampi monessa asiassa.",
+        "Vaihtotase kokoaa tavara- ja palvelukaupan sekä tulovirtoja. Kauppatase on kapeampi: tavaravienti miinus tavaratuonti."
+      ],
+      "example": {
+        "prompt": "Vaihtotase: Tavaroiden vienti on 90 ja tuonti 110.",
+        "solution": "Kauppatase on 90 − 110 = −20, eli tavarakauppa on alijäämäinen."
+      },
+      "howToPractice": [
+        "Erottele kauppatase, palvelutase ja vaihtotase.",
+        "Kysy, onko kyse absoluuttisesta vai suhteellisesta edusta.",
+        "Muista, että tuonti voi hyödyttää kuluttajia, vaikka se vähennetään BKT-kaavassa."
+      ],
+      "commonTrap": "Yleinen ansa: päättelet viennin ylijäämästä koko vaihtotaseen tilanteen, vaikka muut erät voivat muuttaa kokonaisuuden."
+    },
+    {
+      "id": "ulkomaa-2",
+      "category": "ulkomaankauppa",
+      "name": "Suhteellinen etu & vapaakauppa",
+      "status": "missing",
+      "source": "YH2 luku 9",
+      "summary": "Ricardon teoria: maa erikoistuu missä se on suhteellisesti tehokkain. Tariffit, WTO.",
+      "keyTerms": [
+        "suhteellinen etu",
+        "WTO",
+        "vapaakauppa"
+      ],
+      "theory": [
+        "Ulkomaankauppa perustuu erikoistumiseen ja suhteelliseen etuun. Maa voi hyötyä kaupasta, vaikka toinen maa olisi absoluuttisesti tehokkaampi monessa asiassa.",
+        "Vaihtotase kokoaa tavara- ja palvelukaupan sekä tulovirtoja. Kauppatase on kapeampi: tavaravienti miinus tavaratuonti."
+      ],
+      "example": {
+        "prompt": "Suhteellinen etu & vapaakauppa: Tavaroiden vienti on 90 ja tuonti 110.",
+        "solution": "Kauppatase on 90 − 110 = −20, eli tavarakauppa on alijäämäinen."
+      },
+      "howToPractice": [
+        "Erottele kauppatase, palvelutase ja vaihtotase.",
+        "Kysy, onko kyse absoluuttisesta vai suhteellisesta edusta.",
+        "Muista, että tuonti voi hyödyttää kuluttajia, vaikka se vähennetään BKT-kaavassa."
+      ],
+      "commonTrap": "Yleinen ansa: päättelet viennin ylijäämästä koko vaihtotaseen tilanteen, vaikka muut erät voivat muuttaa kokonaisuuden."
+    },
+    {
+      "id": "verotus-1",
+      "category": "verotus",
+      "name": "Verotyypit",
+      "status": "missing",
+      "source": "YH2 luku 11",
+      "summary": "Välittömät (tulo, yhteisö, kiinteistö) vs välilliset (ALV, valmistevero). Progressiivinen vs tasavero.",
+      "keyTerms": [
+        "progressiivinen",
+        "tasavero",
+        "ALV"
+      ],
+      "theory": [
+        "Verotus rahoittaa julkisia palveluja, tasaa tuloeroja ja ohjaa käyttäytymistä. Veron vaikutus riippuu veropohjasta, veroprosentista ja siitä, kuka veron lopulta kantaa.",
+        "Progressiivinen vero tarkoittaa nousevaa veroprosenttia tulojen kasvaessa. Tasavero tarkoittaa samaa prosenttia, ei samaa euromäärää."
+      ],
+      "example": {
+        "prompt": "Verotyypit: Lisätulosta 500 euroa jää käteen 325 euroa.",
+        "solution": "Veroihin ja maksuihin meni 175 euroa, joten marginaaliveroaste on 175 / 500 = 35 %."
+      },
+      "howToPractice": [
+        "Tunnista, onko vero välitön vai välillinen.",
+        "Erottele keskimääräinen veroaste ja marginaaliveroaste.",
+        "Kysy, vaikuttaako vero kulutukseen, työntekoon vai tulonjakoon."
+      ],
+      "commonTrap": "Yleinen ansa: tulkitset tasaveron samaksi euromääräksi kaikille, vaikka se tarkoittaa samaa prosenttia."
+    },
+    {
+      "id": "verotus-2",
+      "category": "verotus",
+      "name": "Marginaalivero",
+      "status": "partial",
+      "source": "YH2 luku 11",
+      "summary": "Marginaalivero = veroprosentti viimeisestä eurosta. Progressiivisessa > keskim. veroaste.",
+      "keyTerms": [
+        "marginaalivero",
+        "keskimääräinen veroaste"
+      ],
+      "theory": [
+        "Verotus rahoittaa julkisia palveluja, tasaa tuloeroja ja ohjaa käyttäytymistä. Veron vaikutus riippuu veropohjasta, veroprosentista ja siitä, kuka veron lopulta kantaa.",
+        "Progressiivinen vero tarkoittaa nousevaa veroprosenttia tulojen kasvaessa. Tasavero tarkoittaa samaa prosenttia, ei samaa euromäärää."
+      ],
+      "example": {
+        "prompt": "Marginaalivero: Lisätulosta 500 euroa jää käteen 325 euroa.",
+        "solution": "Veroihin ja maksuihin meni 175 euroa, joten marginaaliveroaste on 175 / 500 = 35 %."
+      },
+      "howToPractice": [
+        "Tunnista, onko vero välitön vai välillinen.",
+        "Erottele keskimääräinen veroaste ja marginaaliveroaste.",
+        "Kysy, vaikuttaako vero kulutukseen, työntekoon vai tulonjakoon."
+      ],
+      "commonTrap": "Yleinen ansa: tulkitset tasaveron samaksi euromääräksi kaikille, vaikka se tarkoittaa samaa prosenttia."
+    },
+    {
+      "id": "rahoitus-1",
+      "category": "rahoitus",
+      "name": "Pankkitoiminta & korot",
+      "status": "missing",
+      "source": "YH2 luku 13",
+      "summary": "Euribor + marginaali = lainan korko. Lyhennystyypit: tasalyhennys, annuiteetti.",
+      "keyTerms": [
+        "Euribor",
+        "annuiteetti",
+        "tasalyhennys"
+      ],
+      "theory": [
+        "Rahoitusjärjestelmä siirtää varoja säästäjiltä lainaajille. Pankit, korot ja luottokelpoisuus vaikuttavat siihen, kuka saa rahoitusta ja millä hinnalla.",
+        "Lainan hinta ei ole pelkkä nimelliskorko. Todellinen vuosikorko ottaa huomioon myös pakolliset kulut, joten se sopii lainojen vertailuun."
+      ],
+      "example": {
+        "prompt": "Pankkitoiminta & korot: Lainan viitekorko on 3,5 % ja marginaali 0,7 %.",
+        "solution": "Nimelliskorko on 4,2 %. Todellinen vuosikorko voi olla tätä suurempi, jos lainassa on muita kuluja."
+      },
+      "howToPractice": [
+        "Kirjoita lainan osat: viitekorko, marginaali ja muut kulut.",
+        "Vertaa lainoja todellisella vuosikorolla.",
+        "Arvioi, mitä korkojen nousu tekee kuukausimenoille."
+      ],
+      "commonTrap": "Yleinen ansa: vertailet lainoja vain nimelliskoron perusteella ja unohdat avaus- sekä hoitomaksut."
+    },
+    {
+      "id": "sijoitus-1",
+      "category": "sijoittaminen",
+      "name": "Sijoittaminen",
+      "status": "missing",
+      "source": "YH2 luku 14",
+      "summary": "Osake, rahasto, ETF, joukkovelkakirja. P/E, hajauttaminen. Riski ↔ tuotto.",
+      "keyTerms": [
+        "osake",
+        "rahasto",
+        "P/E",
+        "hajauttaminen"
+      ],
+      "theory": [
+        "Sijoittamisessa tuotto-odotus ja riski kulkevat yleensä yhdessä. Varma tuotto on harvinainen, ja suurempi odotettu tuotto tarkoittaa usein suurempaa epävarmuutta.",
+        "Hajauttaminen pienentää yksittäisen kohteen riskiä jakamalla sijoituksia eri yrityksiin, toimialoihin, alueisiin tai omaisuuslajeihin."
+      ],
+      "example": {
+        "prompt": "Sijoittaminen: Salkussa on vain yhden yrityksen osaketta.",
+        "solution": "Yrityskohtainen riski on suuri. Ostamalla useita eri kohteita osa riskistä hajautuu, mutta markkinariski jää silti jäljelle."
+      },
+      "howToPractice": [
+        "Tunnista sijoitustuote: osake, rahasto, ETF tai joukkovelkakirja.",
+        "Kirjoita, mistä tuotto syntyy ja mikä riski siihen liittyy.",
+        "Mieti, onko riski hajautettavissa vai koko markkinaa koskeva."
+      ],
+      "commonTrap": "Yleinen ansa: ajattelet hajauttamisen poistavan kaiken riskin, vaikka se vähentää lähinnä yksittäisiin kohteisiin liittyvää riskiä."
+    },
+    {
+      "id": "valuutta-1",
+      "category": "valuutta",
+      "name": "Valuuttakurssit",
+      "status": "missing",
+      "source": "YH2 luku 15",
+      "summary": "Heikko € → vienti kasvaa. Vahva € → tuonti halpenee.",
+      "keyTerms": [
+        "valuuttakurssi",
+        "devalvaatio"
+      ],
+      "theory": [
+        "Valuuttakurssi kertoo kahden valuutan vaihtosuhteen. Kun euro vahvistuu, yhdellä eurolla saa enemmän toista valuuttaa; kun euro heikkenee, saa vähemmän.",
+        "Kurssimuutokset vaikuttavat vientiin, tuontiin, matkailuun ja ulkomaanvaluutassa oleviin velkoihin. Vaikutus riippuu siitä, missä valuutassa hinnat ja kustannukset ovat."
+      ],
+      "example": {
+        "prompt": "Valuuttakurssit: Kurssi muuttuu 1 € = 1,10 $ tasolta 1 € = 1,20 $ tasolle.",
+        "solution": "Euro vahvistui dollariin nähden. Dollarituonti voi halventua euroissa, mutta vienti dollarialueelle voi vaikeutua."
+      },
+      "howToPractice": [
+        "Kirjoita kurssi sanallisesti: montako dollaria yhdellä eurolla saa?",
+        "Päätä, kumpi valuutta vahvistui.",
+        "Selitä vaikutus erikseen vientiin ja tuontiin."
+      ],
+      "commonTrap": "Yleinen ansa: katsot vain numeron nousua, mutta et päätä, kumman valuutan näkökulmasta kurssi on ilmoitettu."
+    },
+    {
+      "id": "kestava-1",
+      "category": "kestava_kehitys",
+      "name": "Kiertotalous & degrowth",
+      "status": "completed",
+      "source": "YH2",
+      "summary": "Kiertotalous: kasvu OK. Degrowth: kasvu ongelma + ympäristö+sosiaalinen. Jakamistalous.",
+      "keyTerms": [
+        "kiertotalous",
+        "degrowth",
+        "jakamistalous",
+        "viherpesu"
+      ],
+      "theory": [
+        "Kestävä kehitys yhdistää taloudellisen, sosiaalisen ja ekologisen näkökulman. Talouskasvu ei riitä tavoitteeksi, jos kasvu heikentää ympäristöä tai jakautuu erittäin epätasaisesti.",
+        "Kiertotaloudessa materiaalien arvo pyritään säilyttämään kierrossa. Hyvinvoinnin mittareissa tarkastellaan BKT:n lisäksi esimerkiksi tuloeroja, koulutusta, terveyttä ja ympäristöhaittoja."
+      ],
+      "example": {
+        "prompt": "Kiertotalous & degrowth: Tehdas kasvattaa tuotantoa mutta saastuttaa jokea.",
+        "solution": "BKT voi kasvaa, mutta negatiivinen ulkoisvaikutus heikentää hyvinvointia. Siksi tarvitaan laajempaa arviointia kuin pelkkä tuotannon arvo."
+      },
+      "howToPractice": [
+        "Tunnista, mikä kestävyyden ulottuvuus on kyseessä.",
+        "Erota aito ympäristöhyöty viherpesusta.",
+        "Selitä, miksi BKT ei yksin mittaa hyvinvointia."
+      ],
+      "commonTrap": "Yleinen ansa: pidät kaikkea vihreäksi markkinoitua automaattisesti kestävänä ilman vaikutusten tarkastelua."
+    },
+    {
+      "id": "kestava-2",
+      "category": "kestava_kehitys",
+      "name": "Hyvinvoinnin mittarit",
+      "status": "partial",
+      "source": "YH2 luku 5",
+      "summary": "BKT mittaa vain tuotantoa. GPI: + kotityö − ympäristöhaitat. HDI: elintaso+elinikä+koulutus. Gini-kerroin tuloeroille.",
+      "keyTerms": [
+        "GPI",
+        "HDI",
+        "Gini-kerroin"
+      ],
+      "theory": [
+        "Kestävä kehitys yhdistää taloudellisen, sosiaalisen ja ekologisen näkökulman. Talouskasvu ei riitä tavoitteeksi, jos kasvu heikentää ympäristöä tai jakautuu erittäin epätasaisesti.",
+        "Kiertotaloudessa materiaalien arvo pyritään säilyttämään kierrossa. Hyvinvoinnin mittareissa tarkastellaan BKT:n lisäksi esimerkiksi tuloeroja, koulutusta, terveyttä ja ympäristöhaittoja."
+      ],
+      "example": {
+        "prompt": "Hyvinvoinnin mittarit: Tehdas kasvattaa tuotantoa mutta saastuttaa jokea.",
+        "solution": "BKT voi kasvaa, mutta negatiivinen ulkoisvaikutus heikentää hyvinvointia. Siksi tarvitaan laajempaa arviointia kuin pelkkä tuotannon arvo."
+      },
+      "howToPractice": [
+        "Tunnista, mikä kestävyyden ulottuvuus on kyseessä.",
+        "Erota aito ympäristöhyöty viherpesusta.",
+        "Selitä, miksi BKT ei yksin mittaa hyvinvointia."
+      ],
+      "commonTrap": "Yleinen ansa: pidät kaikkea vihreäksi markkinoitua automaattisesti kestävänä ilman vaikutusten tarkastelua."
+    },
+    {
+      "id": "talous-1",
+      "category": "mikrotalous",
+      "name": "Tarpeet ja hyödykkeet",
+      "status": "completed",
+      "source": "YH2 luku 1",
+      "summary": "Taloudellinen toiminta lähtee tarpeista. Hyödykkeet voivat olla tavaroita tai palveluita, kulutus- tai tuotantohyödykkeitä sekä loppu- tai välihyödykkeitä.",
+      "keyTerms": [
+        "tarve",
+        "hyödyke",
+        "kulutushyödyke",
+        "tuotantohyödyke",
+        "välihyödyke"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Tarpeet ja hyödykkeet: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "talous-2",
+      "category": "mikrotalous",
+      "name": "Tuotannontekijät ja niukkuus",
+      "status": "completed",
+      "source": "YH2 luku 1",
+      "summary": "Tuotanto tarvitsee työvoimaa, luonnonvaroja ja pääomaa. Niukkuus pakottaa valintoihin, jolloin vaihtoehtoiskustannus on paras hylätty vaihtoehto.",
+      "keyTerms": [
+        "työvoima",
+        "luonnonvarat",
+        "reaalipääoma",
+        "finanssipääoma",
+        "niukkuus"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Tuotannontekijät ja niukkuus: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "mikro-6",
+      "category": "mikrotalous",
+      "name": "Tuotantomahdollisuudet",
+      "status": "partial",
+      "source": "YH2 luku 1",
+      "summary": "Tuotantomahdollisuuksien käyrä näyttää, mitä voidaan tuottaa rajallisilla resursseilla. Käyrällä liikkuminen kuvaa vaihtosuhdetta kahden tuotteen välillä.",
+      "keyTerms": [
+        "tuotantomahdollisuuksien käyrä",
+        "tehokkuus",
+        "vaihtoehtoiskustannus"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Tuotantomahdollisuudet: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "mikro-7",
+      "category": "mikrotalous",
+      "name": "Jouston tulkinta",
+      "status": "partial",
+      "source": "YH2 luku 7",
+      "summary": "Hintajousto kertoo kysytyn määrän suhteellisen muutoksen hinnan muuttuessa. Joustamaton kysyntä reagoi vähän, joustava kysyntä paljon.",
+      "keyTerms": [
+        "hintajousto",
+        "joustava",
+        "joustamaton",
+        "kokonaismyyntitulo"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Jouston tulkinta: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "mikro-8",
+      "category": "mikrotalous",
+      "name": "Kilpailu ja markkinavoima",
+      "status": "partial",
+      "source": "YH2 luku 7",
+      "summary": "Kilpailu ohjaa hintoja ja laatua kuluttajan eduksi. Markkinavoima, monopoli ja kartellit voivat heikentää tehokkuutta ja nostaa hintoja.",
+      "keyTerms": [
+        "kilpailu",
+        "monopoli",
+        "oligopoli",
+        "kartelli",
+        "markkinavoima"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Kilpailu ja markkinavoima: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "yritys-1",
+      "category": "mikrotalous",
+      "name": "Yrityksen kustannukset ja voitto",
+      "status": "missing",
+      "source": "YH2 luku 8",
+      "summary": "Yritys yhdistää tuotannontekijöitä ja tavoittelee kannattavuutta. Voitto syntyy, kun tulot ylittävät kustannukset, mutta riski ja vastuu riippuvat yritysmuodosta.",
+      "keyTerms": [
+        "liikevaihto",
+        "kustannus",
+        "voitto",
+        "riski",
+        "yritysmuoto"
+      ],
+      "theory": [
+        "Mikrotalous tarkastelee kotitalouksien, yritysten ja markkinoiden päätöksiä. Kysyntä kuvaa ostohalukkuutta eri hinnoilla ja tarjonta myyntihalukkuutta eri hinnoilla.",
+        "Kun hyödykkeen oma hinta muuttuu, liikutaan yleensä pitkin käyrää. Kun tulot, kustannukset, teknologia tai mieltymykset muuttuvat, koko käyrä voi siirtyä."
+      ],
+      "example": {
+        "prompt": "Yrityksen kustannukset ja voitto: Kahvin hinta nousee, mutta kuluttajien tulot eivät muutu.",
+        "solution": "Kysytty määrä kahvia laskee liikkeenä pitkin kysyntäkäyrää. Jos kuluttajien tulot muuttuisivat, kysyntäkäyrä voisi siirtyä."
+      },
+      "howToPractice": [
+        "Piirrä kysyntä- ja tarjontakäyrä ennen kuin päätät suunnan.",
+        "Erottele hinnan muutos muista taustatekijöistä.",
+        "Nimeä vaikutus tasapainohintaan ja tasapainomäärään."
+      ],
+      "commonTrap": "Yleinen ansa: kutsut hinnan aiheuttamaa määrän muutosta kysyntäkäyrän siirtymäksi."
+    },
+    {
+      "id": "makro-7",
+      "category": "makrotalous",
+      "name": "Kansantalouden kiertokulku",
+      "status": "partial",
+      "source": "YH2 luku 4",
+      "summary": "Kotitaloudet, yritykset, julkinen sektori, rahoituslaitokset ja ulkomaat muodostavat rahavirtojen ja reaalivirtojen kokonaisuuden.",
+      "keyTerms": [
+        "kotitaloudet",
+        "yritykset",
+        "julkinen sektori",
+        "rahavirta",
+        "reaalivirta"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "Kansantalouden kiertokulku: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "makro-8",
+      "category": "makrotalous",
+      "name": "BKT:n mittaaminen syvemmin",
+      "status": "partial",
+      "source": "YH2 luku 5",
+      "summary": "BKT voidaan hahmottaa tuotannon, tulojen tai menojen kautta. Menomenetelmässä tuonti vähennetään, ja reaalinen BKT korjaa hintatason muutoksen.",
+      "keyTerms": [
+        "BKT",
+        "menomenetelmä",
+        "reaalinen BKT",
+        "nimellinen BKT",
+        "tuonti"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "BKT:n mittaaminen syvemmin: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "verotus-3",
+      "category": "verotus",
+      "name": "Verotuksen tavoitteet",
+      "status": "missing",
+      "source": "YH2 luvut 10-11",
+      "summary": "Veroilla rahoitetaan julkisia palveluja, tasataan tuloeroja ja ohjataan käyttäytymistä. Veropohja ja kannustimet vaikuttavat verotuksen toimivuuteen.",
+      "keyTerms": [
+        "julkinen talous",
+        "veropohja",
+        "progressio",
+        "kannustin",
+        "tulonjako"
+      ],
+      "theory": [
+        "Verotus rahoittaa julkisia palveluja, tasaa tuloeroja ja ohjaa käyttäytymistä. Veron vaikutus riippuu veropohjasta, veroprosentista ja siitä, kuka veron lopulta kantaa.",
+        "Progressiivinen vero tarkoittaa nousevaa veroprosenttia tulojen kasvaessa. Tasavero tarkoittaa samaa prosenttia, ei samaa euromäärää."
+      ],
+      "example": {
+        "prompt": "Verotuksen tavoitteet: Lisätulosta 500 euroa jää käteen 325 euroa.",
+        "solution": "Veroihin ja maksuihin meni 175 euroa, joten marginaaliveroaste on 175 / 500 = 35 %."
+      },
+      "howToPractice": [
+        "Tunnista, onko vero välitön vai välillinen.",
+        "Erottele keskimääräinen veroaste ja marginaaliveroaste.",
+        "Kysy, vaikuttaako vero kulutukseen, työntekoon vai tulonjakoon."
+      ],
+      "commonTrap": "Yleinen ansa: tulkitset tasaveron samaksi euromääräksi kaikille, vaikka se tarkoittaa samaa prosenttia."
+    },
+    {
+      "id": "rahoitus-2",
+      "category": "rahoitus",
+      "name": "Raha, pankit ja luotonanto",
+      "status": "missing",
+      "source": "YH2 luku 13",
+      "summary": "Pankit välittävät rahoitusta säästäjiltä lainaajille ja hoitavat maksuliikennettä. Luotto kasvattaa ostovoimaa nyt, mutta sitoo tulevia tuloja.",
+      "keyTerms": [
+        "pankki",
+        "luotto",
+        "talletus",
+        "maksuliikenne",
+        "viitekorko"
+      ],
+      "theory": [
+        "Rahoitusjärjestelmä siirtää varoja säästäjiltä lainaajille. Pankit, korot ja luottokelpoisuus vaikuttavat siihen, kuka saa rahoitusta ja millä hinnalla.",
+        "Lainan hinta ei ole pelkkä nimelliskorko. Todellinen vuosikorko ottaa huomioon myös pakolliset kulut, joten se sopii lainojen vertailuun."
+      ],
+      "example": {
+        "prompt": "Raha, pankit ja luotonanto: Lainan viitekorko on 3,5 % ja marginaali 0,7 %.",
+        "solution": "Nimelliskorko on 4,2 %. Todellinen vuosikorko voi olla tätä suurempi, jos lainassa on muita kuluja."
+      },
+      "howToPractice": [
+        "Kirjoita lainan osat: viitekorko, marginaali ja muut kulut.",
+        "Vertaa lainoja todellisella vuosikorolla.",
+        "Arvioi, mitä korkojen nousu tekee kuukausimenoille."
+      ],
+      "commonTrap": "Yleinen ansa: vertailet lainoja vain nimelliskoron perusteella ja unohdat avaus- sekä hoitomaksut."
+    },
+    {
+      "id": "rahoitus-3",
+      "category": "rahoitus",
+      "name": "Lainan todellinen kustannus",
+      "status": "missing",
+      "source": "YH2 luku 13",
+      "summary": "Todellinen vuosikorko kokoaa nimelliskoron ja pakolliset kulut vertailukelpoiseksi luvuksi. Se on tärkeä etenkin kulutusluotoissa ja osamaksuissa.",
+      "keyTerms": [
+        "todellinen vuosikorko",
+        "nimelliskorko",
+        "marginaali",
+        "kulutusluotto",
+        "osamaksu"
+      ],
+      "theory": [
+        "Rahoitusjärjestelmä siirtää varoja säästäjiltä lainaajille. Pankit, korot ja luottokelpoisuus vaikuttavat siihen, kuka saa rahoitusta ja millä hinnalla.",
+        "Lainan hinta ei ole pelkkä nimelliskorko. Todellinen vuosikorko ottaa huomioon myös pakolliset kulut, joten se sopii lainojen vertailuun."
+      ],
+      "example": {
+        "prompt": "Lainan todellinen kustannus: Lainan viitekorko on 3,5 % ja marginaali 0,7 %.",
+        "solution": "Nimelliskorko on 4,2 %. Todellinen vuosikorko voi olla tätä suurempi, jos lainassa on muita kuluja."
+      },
+      "howToPractice": [
+        "Kirjoita lainan osat: viitekorko, marginaali ja muut kulut.",
+        "Vertaa lainoja todellisella vuosikorolla.",
+        "Arvioi, mitä korkojen nousu tekee kuukausimenoille."
+      ],
+      "commonTrap": "Yleinen ansa: vertailet lainoja vain nimelliskoron perusteella ja unohdat avaus- sekä hoitomaksut."
+    },
+    {
+      "id": "sijoitus-2",
+      "category": "sijoittaminen",
+      "name": "Sijoitustuotteet ja riskit",
+      "status": "missing",
+      "source": "YH2 luku 14",
+      "summary": "Osakkeet, rahastot, ETF:t ja joukkovelkakirjat tarjoavat erilaisia tuotto-riskiprofiileja. Hajauttaminen pienentää yksittäisen kohteen riskiä.",
+      "keyTerms": [
+        "osake",
+        "rahasto",
+        "ETF",
+        "joukkovelkakirja",
+        "hajauttaminen"
+      ],
+      "theory": [
+        "Sijoittamisessa tuotto-odotus ja riski kulkevat yleensä yhdessä. Varma tuotto on harvinainen, ja suurempi odotettu tuotto tarkoittaa usein suurempaa epävarmuutta.",
+        "Hajauttaminen pienentää yksittäisen kohteen riskiä jakamalla sijoituksia eri yrityksiin, toimialoihin, alueisiin tai omaisuuslajeihin."
+      ],
+      "example": {
+        "prompt": "Sijoitustuotteet ja riskit: Salkussa on vain yhden yrityksen osaketta.",
+        "solution": "Yrityskohtainen riski on suuri. Ostamalla useita eri kohteita osa riskistä hajautuu, mutta markkinariski jää silti jäljelle."
+      },
+      "howToPractice": [
+        "Tunnista sijoitustuote: osake, rahasto, ETF tai joukkovelkakirja.",
+        "Kirjoita, mistä tuotto syntyy ja mikä riski siihen liittyy.",
+        "Mieti, onko riski hajautettavissa vai koko markkinaa koskeva."
+      ],
+      "commonTrap": "Yleinen ansa: ajattelet hajauttamisen poistavan kaiken riskin, vaikka se vähentää lähinnä yksittäisiin kohteisiin liittyvää riskiä."
+    },
+    {
+      "id": "valuutta-2",
+      "category": "valuutta",
+      "name": "Valuuttakurssien vaikutusketjut",
+      "status": "missing",
+      "source": "YH2 luku 15",
+      "summary": "Valuutan heikkeneminen voi tukea vientiä mutta kallistaa tuontia. Vaikutus riippuu sopimuksista, kustannuksista ja yritysten hinnoitteluvoimasta.",
+      "keyTerms": [
+        "valuuttakurssi",
+        "vienti",
+        "tuonti",
+        "devalvoituminen",
+        "revalvoituminen"
+      ],
+      "theory": [
+        "Valuuttakurssi kertoo kahden valuutan vaihtosuhteen. Kun euro vahvistuu, yhdellä eurolla saa enemmän toista valuuttaa; kun euro heikkenee, saa vähemmän.",
+        "Kurssimuutokset vaikuttavat vientiin, tuontiin, matkailuun ja ulkomaanvaluutassa oleviin velkoihin. Vaikutus riippuu siitä, missä valuutassa hinnat ja kustannukset ovat."
+      ],
+      "example": {
+        "prompt": "Valuuttakurssien vaikutusketjut: Kurssi muuttuu 1 € = 1,10 $ tasolta 1 € = 1,20 $ tasolle.",
+        "solution": "Euro vahvistui dollariin nähden. Dollarituonti voi halventua euroissa, mutta vienti dollarialueelle voi vaikeutua."
+      },
+      "howToPractice": [
+        "Kirjoita kurssi sanallisesti: montako dollaria yhdellä eurolla saa?",
+        "Päätä, kumpi valuutta vahvistui.",
+        "Selitä vaikutus erikseen vientiin ja tuontiin."
+      ],
+      "commonTrap": "Yleinen ansa: katsot vain numeron nousua, mutta et päätä, kumman valuutan näkökulmasta kurssi on ilmoitettu."
+    },
+    {
+      "id": "makro-9",
+      "category": "makrotalous",
+      "name": "Suhdanteet ja automaattiset vakauttajat",
+      "status": "missing",
+      "source": "YH2 luvut 16 ja 20",
+      "summary": "Suhdannevaihtelu näkyy tuotannossa, työllisyydessä ja hinnoissa. Verot ja tulonsiirrot voivat tasata vaihtelua ilman erillistä päätöstä.",
+      "keyTerms": [
+        "suhdanne",
+        "taantuma",
+        "elvytys",
+        "automaattinen vakauttaja",
+        "kokonaiskysyntä"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "Suhdanteet ja automaattiset vakauttajat: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "makro-10",
+      "category": "makrotalous",
+      "name": "Työttömyyden lajit",
+      "status": "missing",
+      "source": "YH2 luku 18",
+      "summary": "Kitka-, rakenne- ja suhdannetyöttömyys johtuvat eri syistä, joten myös lääkkeet eroavat. Kohtaanto-ongelma on tärkeä rakennepuolen käsite.",
+      "keyTerms": [
+        "kitkatyöttömyys",
+        "rakennetyöttömyys",
+        "suhdannetyöttömyys",
+        "kohtaanto",
+        "työllisyysaste"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "Työttömyyden lajit: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "makro-11",
+      "category": "makrotalous",
+      "name": "Talouspolitiikan koulukunnat",
+      "status": "missing",
+      "source": "YH2 luku 21",
+      "summary": "Keynesiläisyys korostaa kokonaiskysyntää, monetarismi rahan määrää ja inflaatiota, ja tarjontapuolen ajattelu kannustimia ja tuotantokykyä.",
+      "keyTerms": [
+        "Keynes",
+        "monetarismi",
+        "tarjontapuoli",
+        "inflaatio",
+        "kokonaiskysyntä"
+      ],
+      "theory": [
+        "Makrotalous tarkastelee koko kansantaloutta: tuotantoa, työllisyyttä, inflaatiota, korkoja ja ulkomaankauppaa. Yksittäisten markkinoiden sijasta katsotaan kokonaiskysyntää ja kokonaistarjontaa.",
+        "BKT mittaa tuotannon arvoa, mutta se ei yksin kerro hyvinvoinnista. Siksi tehtävissä pitää erottaa tuotanto, tulonjako, ostovoima ja ympäristövaikutukset."
+      ],
+      "example": {
+        "prompt": "Talouspolitiikan koulukunnat: C=100, I=25, G=40, X=30 ja M=20.",
+        "solution": "Menomenetelmän BKT on C + I + G + (X − M) = 100 + 25 + 40 + 10 = 175. Tuonti vähennetään."
+      },
+      "howToPractice": [
+        "Kirjoita auki, mistä makromuuttujasta puhutaan: BKT, inflaatio, työttömyys vai korko.",
+        "Päätä, onko muutos nimellinen vai reaalinen.",
+        "Selitä vaikutusketju: mikä muuttuu ensin ja mihin se vaikuttaa seuraavaksi."
+      ],
+      "commonTrap": "Yleinen ansa: lisäät tuonnin BKT:hen, vaikka se pitää vähentää kotimaisen tuotannon mittaamiseksi."
+    },
+    {
+      "id": "tilasto-6",
+      "category": "tilastot",
+      "name": "Luokiteltu jatkuva jakauma",
+      "status": "partial",
+      "source": "EkonomiKirja 3.1",
+      "summary": "Kun aineisto luokitellaan väleihin, tunnuslukuja arvioidaan luokkakeskusten ja frekvenssien avulla. Luokittelu helpottaa suurten aineistojen lukemista.",
+      "keyTerms": [
+        "luokkaväli",
+        "luokkakeskus",
+        "frekvenssi",
+        "histogrammi"
+      ],
+      "theory": [
+        "Tilastotehtävässä ensimmäinen työ on tunnistaa muuttuja, asteikko ja havaintojen määrä. Sen jälkeen valitaan oikea tunnusluku: sijaintia kuvaavat keskiluvut, vaihtelua hajontaluvut.",
+        "Kuvioissa ja taulukoissa akselit, yksiköt ja luokittelut määräävät tulkinnan. Älä tulkitse prosenttilukuja absoluuttisina määrinä ilman kokonaismäärää."
+      ],
+      "example": {
+        "prompt": "Luokiteltu jatkuva jakauma: Aineisto 2, 3, 3, 4, 18.",
+        "solution": "Moodi on 3, mediaani on 3 ja keskiarvo on 6. Ääriarvo 18 vetää keskiarvoa ylöspäin, joten mediaani voi kuvata tyypillistä arvoa paremmin."
+      },
+      "howToPractice": [
+        "Tunnista, kysytäänkö keskilukua, hajontaa vai riippuvuutta.",
+        "Kirjoita kaava ennen numeroiden sijoittamista.",
+        "Selitä sanallisesti, mitä saatu luku tarkoittaa aineistossa."
+      ],
+      "commonTrap": "Yleinen ansa: sekoitat varianssin ja keskihajonnan tai päätät korrelaatiosta kausaalisuuden."
+    },
+    {
+      "id": "tilasto-7",
+      "category": "tilastot",
+      "name": "Eksponentiaalinen malli",
+      "status": "partial",
+      "source": "EkonomiKirja 3.3",
+      "summary": "Eksponentiaalinen malli kuvaa tasaista suhteellista kasvua tai vähenemistä. Kasvukerroin 1+r kertoo muutoksen jokaisella jaksolla.",
+      "keyTerms": [
+        "eksponentiaalinen malli",
+        "kasvukerroin",
+        "puoliintuminen",
+        "tuplaantuminen"
+      ],
+      "theory": [
+        "Tilastotehtävässä ensimmäinen työ on tunnistaa muuttuja, asteikko ja havaintojen määrä. Sen jälkeen valitaan oikea tunnusluku: sijaintia kuvaavat keskiluvut, vaihtelua hajontaluvut.",
+        "Kuvioissa ja taulukoissa akselit, yksiköt ja luokittelut määräävät tulkinnan. Älä tulkitse prosenttilukuja absoluuttisina määrinä ilman kokonaismäärää."
+      ],
+      "example": {
+        "prompt": "Eksponentiaalinen malli: Aineisto 2, 3, 3, 4, 18.",
+        "solution": "Moodi on 3, mediaani on 3 ja keskiarvo on 6. Ääriarvo 18 vetää keskiarvoa ylöspäin, joten mediaani voi kuvata tyypillistä arvoa paremmin."
+      },
+      "howToPractice": [
+        "Tunnista, kysytäänkö keskilukua, hajontaa vai riippuvuutta.",
+        "Kirjoita kaava ennen numeroiden sijoittamista.",
+        "Selitä sanallisesti, mitä saatu luku tarkoittaa aineistossa."
+      ],
+      "commonTrap": "Yleinen ansa: sekoitat varianssin ja keskihajonnan tai päätät korrelaatiosta kausaalisuuden."
+    },
+    {
+      "id": "tn-4",
+      "category": "kombinatoriikka",
+      "name": "Vaihtoehtojen lukumäärä",
+      "status": "partial",
+      "source": "EkonomiKirja 5.1",
+      "summary": "Kertolaskuperiaate, permutaatiot ja kombinaatiot ratkaisevat erilaisia lukumäärätehtäviä. Tärkein kysymys on, merkitseekö järjestys.",
+      "keyTerms": [
+        "kertolaskuperiaate",
+        "permutaatio",
+        "kombinaatio",
+        "järjestys"
+      ],
+      "theory": [
+        "Kombinatoriikassa tärkein päätös on, merkitseekö järjestys. Jos järjestys merkitsee, käytä permutaatioita tai kertolaskuperiaatetta. Jos ei merkitse, käytä kombinaatioita.",
+        "Tee valintatilanne vaiheiksi: montako vaihtoehtoa on ensimmäisessä vaiheessa, montako toisessa, ja väheneekö määrä valintojen jälkeen."
+      ],
+      "example": {
+        "prompt": "Vaihtoehtojen lukumäärä: Kuudesta henkilöstä valitaan puheenjohtaja ja sihteeri.",
+        "solution": "Järjestys/rooli merkitsee: puheenjohtajaksi 6 vaihtoehtoa ja sihteeriksi 5, yhteensä 6 × 5 = 30."
+      },
+      "howToPractice": [
+        "Kysy aina: ovatko roolit erilaisia vai muodostetaanko vain ryhmä?",
+        "Jos sama valinta lasketaan monta kertaa, jaa kertomalla syntynyt ylimääräinen järjestysten määrä pois.",
+        "Testaa pienellä esimerkillä, jos kaava tuntuu epävarmalta."
+      ],
+      "commonTrap": "Yleinen ansa: käytät permutaatiota ryhmävalinnassa, vaikka järjestyksellä ei ole merkitystä."
+    }
+  ]
+}
