@@ -14,7 +14,10 @@ let _questionsCache: QuestionsData | null = null;
 
 export async function loadQuestionsData(): Promise<QuestionsData> {
   if (_questionsCache) return _questionsCache;
-  const res = await fetch("/data/questions.json");
+  let res = await fetch("/data/questions.json");
+  if (!res.ok) {
+    res = await fetch("/data/questions.sample.json");
+  }
   if (!res.ok) throw new Error(`Failed to load questions: ${res.status}`);
   _questionsCache = await res.json();
   return _questionsCache!;

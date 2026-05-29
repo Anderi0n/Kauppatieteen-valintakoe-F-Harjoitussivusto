@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect, useCallback } from "react";
 import { MessageCircle, X, Send, Loader2, Bot, TrendingUp, BookOpen } from "lucide-react";
 import { loadState } from "@/lib/storage";
+import { loadQuestionsData } from "@/lib/data";
 import { TOPIC_LABELS, DIFFICULTY_LABELS, formatFinnishDate, getDaysUntilExam, getNextExamDate } from "@/lib/constants";
 import type { Question } from "@/lib/types";
 
@@ -10,9 +11,8 @@ import type { Question } from "@/lib/types";
 let _questionsCache: Question[] | null = null;
 async function getQuestions(): Promise<Question[]> {
   if (_questionsCache) return _questionsCache;
-  const res = await fetch("/data/questions.json");
-  const data = await res.json();
-  _questionsCache = data.questions as Question[];
+  const data = await loadQuestionsData();
+  _questionsCache = data.questions;
   return _questionsCache;
 }
 

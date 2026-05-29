@@ -29,11 +29,8 @@ Built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, **Rech
    cp .env.example .env.local
    ```
 
-3. **Set up the question bank:**
-   The full exam question bank (`public/data/questions.json`) is kept private and excluded from this repository. To run locally with the included original sample questions, copy the sample dataset:
-   ```bash
-   cp public/data/questions.sample.json public/data/questions.json
-   ```
+3. **Question bank:**
+   The repository includes **571 questions** out of the box in `public/data/questions.sample.json` (**294** public past *Kauppatieteellisen alan yhteisvalinta* entrance exam questions from 2018–2025 + **277** original practice questions), plus **72** applied material-set questions in `public/data/materials.json`. Commercial textbook questions are excluded. The app loads `public/data/questions.json` if present and automatically falls back to `public/data/questions.sample.json`.
 
 4. **Run the development server:**
    ```bash
