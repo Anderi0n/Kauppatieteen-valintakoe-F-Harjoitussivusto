@@ -6,7 +6,7 @@ import { useState, useRef, useEffect } from "react";
 import {
   AlertTriangle, BookOpen, Calculator, CalendarDays, ChevronDown,
   ClipboardCheck, FileText, FlaskConical, GraduationCap,
-  LayoutDashboard, Library, RotateCcw, Timer, TrendingUp,
+  LayoutDashboard, Library, RotateCcw, ShieldCheck, Timer, TrendingUp,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { getDaysUntilExam } from "@/lib/constants";
@@ -33,6 +33,7 @@ const moreLinks = [
   { href: "/ansat",    label: "Ansaluettelo",     icon: AlertTriangle },
   { href: "/laskin",   label: "Laskin-drillit",   icon: Calculator },
   { href: "/koepaiva", label: "Koepäivä",         icon: ClipboardCheck },
+  { href: "/tietosuoja", label: "Tietosuoja & Ehdot", icon: ShieldCheck },
 ];
 
 export function Navigation() {

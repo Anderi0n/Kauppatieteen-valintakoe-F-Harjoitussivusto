@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { Navigation } from "@/components/Navigation";
 import { ChatPanel } from "@/components/ChatPanel";
+import { Footer } from "@/components/Footer";
 import { AuthProvider } from "@/lib/auth-context";
 
 const inter = localFont({
@@ -31,6 +32,7 @@ export default function RootLayout({
         <AuthProvider>
           <Navigation />
           <main className="pt-14 min-h-screen">{children}</main>
+          <Footer />
           <ChatPanel />
         </AuthProvider>
       </body>

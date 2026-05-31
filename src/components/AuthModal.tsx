@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { X, Loader2, LogIn, UserPlus } from "lucide-react";
 import { useAuth } from "@/lib/auth-context";
 
@@ -101,13 +102,24 @@ export function AuthModal({ onClose }: AuthModalProps) {
         </form>
 
         {/* Footer */}
-        <div className="px-6 pb-5 text-center">
+        <div className="px-6 pb-5 text-center space-y-2">
           <button
             onClick={() => { setMode(m => m === "login" ? "signup" : "login"); setError(null); setSuccess(null); }}
             className="text-xs text-[#9a8a6a] hover:text-[#d4a853] transition-colors"
           >
             {mode === "login" ? "Ei tiliä? Luo tili →" : "Onko sinulla jo tili? Kirjaudu →"}
           </button>
+          <p className="text-[11px] text-[#9a8a6a]/80 leading-snug">
+            Käyttämällä tiliä hyväksyt{" "}
+            <Link
+              href="/tietosuoja"
+              onClick={onClose}
+              className="text-[#d4a853] hover:underline"
+            >
+              tietosuojaselosteen ja käyttöehdot
+            </Link>
+            .
+          </p>
         </div>
       </div>
       </div>
