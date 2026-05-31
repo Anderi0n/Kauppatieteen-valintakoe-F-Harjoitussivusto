@@ -8,15 +8,10 @@ import { loadState, toggleTopicStudied } from "@/lib/storage";
 import type { Topic } from "@/lib/types";
 
 const CATEGORY_LABELS: Record<string, string> = {
+  ...TOPIC_LABELS,
   matematiikka: "Matematiikka",
   talous: "Talous",
   logiikka: "Logiikka & Päättely",
-};
-
-const STATUS_CONFIG = {
-  completed: { dot: "bg-green-500", label: "Valmis", text: "text-green-300" },
-  partial:   { dot: "bg-yellow-500", label: "Kesken", text: "text-yellow-300" },
-  missing:   { dot: "bg-red-500",   label: "Puuttuu", text: "text-red-300" },
 };
 
 export default function TheoryPage() {
@@ -96,7 +91,6 @@ export default function TheoryPage() {
             {filteredTopics.map((topic) => {
               const done = studied.includes(topic.id);
               const isSelected = topic.id === selectedId;
-              const sc = STATUS_CONFIG[topic.status];
               return (
                 <button
                   key={topic.id}
@@ -105,7 +99,7 @@ export default function TheoryPage() {
                     isSelected ? "bg-[#2a2519]" : "hover:bg-[#1a1810]"
                   }`}
                 >
-                  <div className={`w-2 h-2 rounded-full shrink-0 ${sc.dot}`} />
+                  <div className={`w-2 h-2 rounded-full shrink-0 ${done ? "bg-green-500" : "bg-[#4a4032]"}`} />
                   <div className="flex-1 min-w-0">
                     <div className="text-xs text-[#9a8a6a] truncate">{TOPIC_LABELS[topic.id] ?? topic.id}</div>
                     <div className={`text-sm font-medium truncate ${isSelected ? "text-[#d4a853]" : "text-[#e8dcc4]"}`}>
@@ -152,7 +146,6 @@ function TopicDetail({ topic, done, onToggleStudied }: {
   onToggleStudied: () => void;
 }) {
   const [openSection, setOpenSection] = useState<string | null>("teoria");
-  const sc = STATUS_CONFIG[topic.status];
 
   return (
     <div className="bg-[#1e1b14] border border-[#3a3228] rounded-lg p-5">
@@ -160,8 +153,10 @@ function TopicDetail({ topic, done, onToggleStudied }: {
       <div className="flex items-start justify-between gap-3 mb-4">
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 mb-1">
-            <div className={`w-2 h-2 rounded-full ${sc.dot}`} />
-            <span className={`text-xs ${sc.text}`}>{sc.label}</span>
+            <div className={`w-2 h-2 rounded-full ${done ? "bg-green-500" : "bg-[#4a4032]"}`} />
+            <span className={`text-xs ${done ? "text-green-300" : "text-[#9a8a6a]"}`}>
+              {done ? "Opittu" : "Ei opittu"}
+            </span>
             <span className="text-xs text-[#9a8a6a]">·</span>
             <span className="text-xs text-[#9a8a6a]">{TOPIC_LABELS[topic.category] ?? topic.category}</span>
           </div>
